@@ -22,3 +22,21 @@ Preview: the `edxspan-site` launch configuration (port 8804).
 - `gen/mocks.py` – Paper 1 = listening exactly 30 + reading exactly 30 + translation 20; Paper 2 = translation + an EITHER/OR pair for every work; Paper 3 = card + IRP.
 
 Real Pearson papers, mark schemes and reports are © Pearson and linked for private revision; everything else is original.
+
+## Old-specification papers
+
+Questions from the Edexcel GCE Spanish (6SP02 reading, 6SP04 translation, 2011-2016) papers that still test the current specification sit beside the current ones:
+on the topic pages, in an "Older specification papers" section of past.html with one page per paper in `site/old/`,
+and in the paper builder (its old-specification select: current papers first, old ones fill gaps, by default).
+The old PDFs are linked at their source, not copied. Pearson no longer hosts these question papers, so they come from the exampaperspractice.co.uk mirror. Listening (no recordings), stimulus writing and the free essays are left out (DROP_Q).
+
+```
+python tools/fetch_legacy.py              # download the old papers + mark schemes listed in bank/legacy_spec.py (official-papers/legacy/)
+python tools/legacy.py                    # split them into questions -> data/legacy_raw.json
+python tools/legacy.py --crops --pdfdata  # question / mark-scheme crops + print data
+python build.py                           # gen/legacy.py matches each question to the current topics
+```
+
+`bank/legacy_spec.py` holds the sources, OFFSPEC patterns (content no longer on the specification, always left out),
+UNIT_TOPICS (the current topics each old unit fed) and keyword tweaks; a question is kept only when most of its marks
+match a current topic. Papers whose marks do not add up, or whose mark scheme cannot be matched, are skipped.

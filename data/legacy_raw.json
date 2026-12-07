@@ -1,0 +1,3036 @@
+[
+ {
+  "unit": "6SP02",
+  "series": "JUN11",
+  "qp": "LEG-6SP02-QP-JUN11.pdf",
+  "ms": "LEG-6SP02-MS-JUN11.pdf",
+  "ins": null,
+  "total": 70,
+  "items": [
+   {
+    "id": "L-6SP02-JUN11-01",
+    "q": 1,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Escucha este reportaje de radio. Escoge la terminación correcta para estas frases. Pon una equis en la casilla apropiada. La electricidad se genera... A de la música B del movimiento de los que bailan C de las luces (ii) La discoteca... A abrió sus puertas hace un año B ya no funciona C es la mejor del mundo (iii) También respetan el medio ambiente... A los servicios B los niveles de ruido C las bebidas (iv) Entrar no cuesta nada para los que llegan... A con un grupo B en autobús C temprano"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-6SP02-JUN11-01.png",
+    "size": [
+     1164,
+     961
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6SP02-JUN11-01-ms.png",
+    "ms_size": [
+     689,
+     261
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN11-02",
+    "q": 2,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Texto 2 – La educación sexual Escucha este programa de radio. ¿Cuáles de las siguientes declaraciones son correctas? Pon una equis en las cuatro casillas apropiadas. A La educación sexual va a ser obligatoria B Todos los estudiantes ya tienen clases de educación sexual C Los jóvenes no necesitan aprender sobre el sexo D Van a proporcionar anticonceptivos en las escuelas E Los profesores podrán mencionar el aborto F Los padres deberían hablar de sexo con sus hijos G Actualmente, sólo el gobierno decide lo que aprenden los jóvenes H La familia puede influir en la educación"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-6SP02-JUN11-02.png",
+    "size": [
+     1164,
+     1310
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6SP02-JUN11-02-ms.png",
+    "ms_size": [
+     689,
+     66
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN11-03",
+    "q": 3,
+    "marks": 4,
+    "stem": "Texto 3 – La globalización Escucha este podcast. Luego lee el siguiente resumen del extracto. Rellena los espacios en blanco con la palabra adecuada de la lista de abajo, según lo que oyes.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "En el pasado la .............................................................. era muy evidente."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Todos tenían .............................................................. y aspectos diferentes."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Hoy en día puedes .............................................................. lo que te gusta en cada lugar."
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Algunos piensan que deberíamos .............................................................. nuestras diferencias. consumir edad eliminar escuchar nacionalidad preservar ropa teléfonos"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-6SP02-JUN11-03.png",
+    "size": [
+     1164,
+     1310
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6SP02-JUN11-03-ms.png",
+    "ms_size": [
+     689,
+     262
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN11-04",
+    "q": 4,
+    "marks": 8,
+    "stem": "Texto 4 – Entrevista con Carlos Acosta Escucha esta entrevista con Carlos Acosta, bailarín cubano. Contesta las siguientes preguntas en español .",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "¿Qué esperaba obtener por medio del robo durante su niñez?"
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "¿Qué impacto positivo ha tenido la pobreza en Carlos?"
+     },
+     {
+      "part": "c",
+      "marks": 2,
+      "text": "¿Qué dice Carlos sobre los prejuicios que existen en el ballet?"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "¿Por qué menciona su autobiografía?"
+     },
+     {
+      "part": "e",
+      "marks": 2,
+      "text": "¿Qué piensa hacer en el futuro? TOTAL FOR SECTION A = 20 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5,
+     6
+    ],
+    "img": "L-6SP02-JUN11-04.png",
+    "size": [
+     1164,
+     1310
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6SP02-JUN11-04-ms.png",
+    "ms_size": [
+     689,
+     895
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN11-05",
+    "q": 5,
+    "marks": 5,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 5,
+      "text": "SECTION B: READING Texto 5 Lee los siguientes consejos y responde a las preguntas. ¿Cómo respetas la naturaleza? Carmen, madre de tres niños Intento transmitir a mis hijos la importancia de apreciar nuestro entorno. Tenemos la obligación de amar la naturaleza. Pero me preocupo, sobre todo, de que mis niños aprendan cómo tienen que hacerlo. ¡Ellos son el futuro del planeta! Roberto, estudiante He comprado una bici. ¿La razón? Todo son ventajas: no produce humos tóxicos, hago ejercicio y no me cuesta nada. También intento informarme de los últimos avances tecnológicos, las formas más eficaces de producir y usar la electricidad. Blanca, profesora Mis padres me enseñaron la importancia de los productos naturales, así que cultivo lo que puedo en la terraza. Lo que compro proviene de cultivos pequeños y controlados. Huyo de la comida precocinada. Cuanto menos proceso de elaboración tenga, menos contamina y, además, es mucho mejor para la salud. Ramón, hombre de negocios Cuando trabajo desde casa, apenas utilizo la impresora y, cuando lo hago, el papel que empleo es siempre reciclado. Otra cosa muy importante es no malgastar el agua. En mi casa, lo tengo claro: nada de llenar la bañera. Una ducha rápida es mejor. Todos los aparatos que tengo son de bajo consumo. Mi eco-lavadora es un gran sistema de ahorro. Según lo que has leído, decide a quién se refieren las siguientes afirmaciones. Pon una equis en la casilla apropiada. Una persona puede tener más de una equis. A B C D Carmen Roberto Blanca Ramón Quiero conservar energía doméstica Quiero enseñar buenos hábitos (iii) Viajo sin contaminar (iv) Me interesa el desarrollo de la producción de energía Sé de dónde viene lo que consumo"
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8
+    ],
+    "img": "L-6SP02-JUN11-05.png",
+    "size": [
+     1164,
+     2619
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6SP02-JUN11-05-ms.png",
+    "ms_size": [
+     689,
+     336
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN11-06",
+    "q": 6,
+    "marks": 5,
+    "stem": "Texto 6 Prohibido fumar en lugares públicos El próximo 1 de enero se introducirá la Nueva Reforma de la Ley del Tabaco que prohibirá fumar en todos los establecimientos públicos cerrados. La ministra de Sanidad y Política Social explicó que «hemos avanzado la Ley del Tabaco para que no se fume en ningún establecimiento público y no se perjudique la salud de los no fumadores». Así, indicó que está en contacto con empresarios, sindicatos y partidos políticos «para lograr un consenso social en este tema». Y puso como ejemplo algunos países en los que ya está implantada, como Turquía -donde se fumaba mucho- y donde ya se ha convertido en una parte de la cultura social. En algunas regiones, sin embargo, se ha manifestado en diversas ocasiones una posición contraria a esta reforma, ya que los dueños de bares y restaurantes han hecho una importante inversión que ahora no sirve de nada. Read the passage above and answer the following questions in English . Your answers must relate exclusively to the passage and convey all the relevant information provided.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "What places will be targeted by the smoking ban?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "What is the purpose of the legislation?"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "Whose views have been sought by the Minister?"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "What has happened in Turkey following similar legislation?"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "What objections are being raised against the new law?"
+     }
+    ],
+    "shared": false,
+    "page": 8,
+    "pages": [
+     8,
+     10
+    ],
+    "img": "L-6SP02-JUN11-06.png",
+    "size": [
+     1164,
+     1310
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6SP02-JUN11-06-ms.png",
+    "ms_size": [
+     689,
+     722
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN11-07",
+    "q": 7,
+    "marks": 10,
+    "stem": "Texto 7 El fútbol se enfrenta a un problema Las autoridades europeas están luchando contra el crimen organizado que controla los resultados de ciertos partidos al presionar a deportistas profesionales con problemas financieros. Anunciaron que había sospechas en los resultados de no menos de 200 partidos de fútbol en nueve ligas europeas y en competiciones de la UEFA. Una investigación reciente condujo a la detención de 15 personas, miembros de una red que operaba a las órdenes de millonarios malayos y chinos. Entre los 15 detenidos había un futbolista de 24 años que se confiesa adicto a apostar. Admite que en total había perdido unos 20.000 euros tras apostar a las carreras de caballos. Un día recibió una visita inesperada de dos hombres desconocidos exigiendo los 20.000 euros. Cuando admitió que no podía pagar, le dijeron que tendría que colaborar en afectar los resultados de los partidos de su equipo de fútbol y le explicaron explícitamente lo que le pasaría si no lo hiciera. El jugador se vendió, fue obligado a intentar que su equipo perdiera 0-3 en su siguiente partido. “Las deudas influyeron pero también me amenazaron con una pistola, me dijeron que me encontrarían, que no podría esconderme”. De hecho, su equipo perdió 0-3 y la deuda fue pagada, pero el equipo comenzó a encadenar malos resultados y descendió a la Tercera División. Luego, una mañana, a las 6:20, la policía llamó a la puerta del futbolista y le interrogaron en la comisaría. Una vez libre, él inició un tratamiento contra la adicción y se puso en manos de su abogado. Por supuesto perdió el contrato con su equipo. Puede ser el final de la carrera de un jugador prometedor que, como tantos deportistas, era amante de la ropa llamativa y a quien le gustaban los coches espectaculares. Como tantos deportistas, alcanzó la madurez física antes que la mental. Contesta estas preguntas en español . En la medida de lo posible, debes utilizar tus propias palabras.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "¿Por qué colaboran con el crimen organizado algunos deportistas?"
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "¿Cómo se sabe que el problema es muy grave?"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "¿Por qué se menciona la cifra 20.000?"
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "¿Por qué decidió el futbolista ayudar a los criminales?"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "¿Qué impacto tuvo su acción en el equipo?"
+     },
+     {
+      "part": "f",
+      "marks": 1,
+      "text": "¿Por qué necesitó terapia?"
+     },
+     {
+      "part": "g",
+      "marks": 2,
+      "text": "¿Cómo son muchos deportistas profesionales? TOTAL FOR SECTION B = 20 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 10,
+    "pages": [
+     10,
+     11,
+     12
+    ],
+    "img": "L-6SP02-JUN11-07.png",
+    "size": [
+     1164,
+     2619
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6SP02-JUN11-07-ms.png",
+    "ms_size": [
+     689,
+     1209
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN11-08",
+    "q": 8,
+    "marks": 30,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "SECTION C: WRITING Texto 8 El Oído: Víctima del MP3 Casi un millón y medio de españoles sufren problemas de oído o hasta de sordera. El gran causante es el uso continuado de auriculares para escuchar (con MP3, MP4, teléfonos móviles manos libres). Ocurre sobre todo entre los más jóvenes, ya que ahora se empiezan a manifestar síntomas de pérdida de audición 30 años antes que nuestros padres, por el uso diario y abusivo de estos sistemas. Encuentras esta noticia en Internet y decides escribir un artículo para la revista de tu colegio. Debes escribir unas 200-220 palabras en español . Debes mencionar: • la popularidad de los MP3, MP4, o teléfonos móviles, • tu opinion sobre el uso de estos sistemas, • un ejemplo personal de los problemas causados por su uso excesivo, • tus consejos a los que usan estos sistemas. TOTAL FOR SECTION C = 30 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "img": "L-6SP02-JUN11-08.png",
+    "size": [
+     1164,
+     6278
+    ],
+    "ms_page": 7,
+    "ms_img": "L-6SP02-JUN11-08-ms.png",
+    "ms_size": [
+     689,
+     45
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6SP02",
+  "series": "JUN12",
+  "qp": "LEG-6SP02-QP-JUN12.pdf",
+  "ms": "LEG-6SP02-MS-JUN12.pdf",
+  "ins": null,
+  "total": 70,
+  "items": [
+   {
+    "id": "L-6SP02-JUN12-01",
+    "q": 1,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Escucha este programa sobre la tecnología. Escoge la terminación correcta para estas frases. Pon una equis en la casilla apropiada. El ordenador de mesa... A seguirá siendo tan importante B está perdiendo popularidad C está bajando de precio (ii) El teléfono móvil... A puede hacer el trabajo de un ordenador B será más grande en el futuro C es más importante que el portátil (iii) Para proteger el cuerpo... A no debes usar demasiado el teléfono móvil B el brazo debe mantener un ángulo de 90 o C debes tener la pantalla al mismo nivel que los ojos (iv) Es difícil... A mantener la posición correcta con un portátil B ver la pantalla de un móvil C usar un aparato de pie"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6SP02-JUN12-01.png",
+    "size": [
+     794,
+     739
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6SP02-JUN12-01-ms.png",
+    "ms_size": [
+     689,
+     287
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN12-02",
+    "q": 2,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Texto 2 – El asma Escucha este podcast. ¿Cuáles de las siguientes declaraciones son correctas? Pon una equis en las cuatro casillas apropiadas. A Nadie debería fumar B Los que sufren de asma a menudo fuman C Tanto fumar como el asma afecta los pulmones D Los fumadores asmáticos toman más medicamentos E El humo afecta el funcionamiento de la medicina F Los fumadores tienen que orinar con más frecuencia G Los fumadores asmáticos pasarán más horas en Urgencias. H Muchos asmáticos fuman después de una crisis asmática"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-6SP02-JUN12-02.png",
+    "size": [
+     794,
+     578
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6SP02-JUN12-02-ms.png",
+    "ms_size": [
+     689,
+     124
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN12-03",
+    "q": 3,
+    "marks": 4,
+    "stem": "Texto 3 – Aprender en casa Escucha este podcast. Luego lee el siguiente resumen del extracto. Rellena los espacios en blanco con la palabra adecuada de la lista de abajo, según lo que oyes . Aprender en casa tiene muchos beneficios. Puedes estudiar cuando te convenga y estudiar (a) .............................................................. si quieres. Otras ventajas son la gran variedad de cursos y (b) .............................................................. . Sin embargo, necesitas",
+    "subs": [
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "compañeros con un amigo el coste niveles un ordenador perseverancia profesor a tu ritmo"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-6SP02-JUN12-03.png",
+    "size": [
+     794,
+     407
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6SP02-JUN12-03-ms.png",
+    "ms_size": [
+     689,
+     587
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN12-04",
+    "q": 4,
+    "marks": 8,
+    "stem": "Texto 4 – ‘La Fuga’ Escucha esta entrevista con Nando, guitarrista del grupo de rock, ‘La Fuga’. Contesta las siguientes preguntas en español :",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "¿Quiénes son Pedro y Raúl? Da dos ideas. (ii) ........................................................................................................................................................................................................................................................................."
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "¿Qué opinión tienen algunos aficionados de los cambios recientes?"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "¿Qué importancia tienen los discos de otros músicos?"
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "¿Qué dice Nando sobre las maneras de comprar música? Da dos ideas diferentes. (ii) ........................................................................................................................................................................................................................................................................."
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "¿Qué piensan los miembros de la banda de las nuevas tecnologías?"
+     },
+     {
+      "part": "f",
+      "marks": 1,
+      "text": "¿Por qué es importante la canción ‘Opciones’? TOTAL FOR SECTION A = 20 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "L-6SP02-JUN12-04.png",
+    "size": [
+     794,
+     707
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6SP02-JUN12-04-ms.png",
+    "ms_size": [
+     689,
+     1029
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN12-05",
+    "q": 5,
+    "marks": 5,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 5,
+      "text": "SECTION B: READING Texto 5 Lee los siguientes anuncios y responde a las preguntas. Turismo alternativo Ecuador Estamos en un área protegida del Ecuador. Disfrutamos de paseos en canoa, almuerzos, introducción y explicación del terreno y visita a la selva con guías naturalistas. Visitamos también La Avenida de los Volcanes, que debe su nombre a estar cerca del Anillo de Fuego. Perú Te ofrecemos programas de turismo solidario que te dan la oportunidad de integrarte en un equipo de voluntarios, participar en proyectos de cooperación sobre el terreno y mejorar las oportunidades educativas de niños que viven en situaciones de pobreza y exclusión social. Puedes disfrutar ayudando a las comunidades indígenas y conservando su entorno. Pirineos Diversión y emoción. Las balsas descienden al ritmo de las olas y entre la espuma de los rápidos. Emoción, risas y adrenalina en la actividad de aventura ideal para disfrutar con los tuyos. Ponemos a tu disposición casco y chaleco salvavidas. Es obligatorio saber nadar. Sevilla Para iniciarse y empezar a conocer el arte flamenco, es posible pasar una semana en Sevilla con alojamiento incluido. Se combinan las visitas a la ciudad con clases diarias de hora y media de flamenco en una escuela situada en pleno corazón de la ciudad. También se pueden incluir cursos de español. Según lo que has leído, decide a qué vacación se refieren las siguientes afirmaciones. Pon una equis en la casilla apropiada. Una vacación puede tener más de una equis. A B C D Ecuador Perú Pirineos Sevilla Hay que tomar medidas de seguridad. (ii) Tendrás un impacto en el medio ambiente. (iii) No hay que pagar un hotel aparte. (iv) Expertos te darán explicaciones. Puedes aprender más de una cosa."
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "L-6SP02-JUN12-05.png",
+    "size": [
+     794,
+     1265
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6SP02-JUN12-05-ms.png",
+    "ms_size": [
+     689,
+     362
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN12-06",
+    "q": 6,
+    "marks": 5,
+    "stem": "Texto 6 Guerra a la obesidad en los colegios Las comunidades autónomas dieron ayer su respaldo a la ministra de Sanidad para poner límites a los alimentos hipercalóricos que se venden en los colegios. Se dará una serie de requisitos que deberán cumplir los productos con mayor aporte energético que se sirven en los centros educativos; un primer paso para combatir la obesidad y el sobrepeso infantil. A partir de ahora los contenidos de estos productos estarán sometidos a determinados criterios nutricionales. Por ejemplo, no deberán contener cafeína ni un nivel elevado de azúcar o de sal. Además Sanidad recomienda que “no haya máquinas expendedoras en los centros de Primaria”, ya que no cuentan con la supervisión de un adulto. También establecen una serie de consejos para los menús escolares: desde el tiempo que debe dedicar el alumno a comer de forma relajada (30 minutos) hasta la frecuencia para consumir los platos (por ejemplo, arroz sólo una vez por semana). Read the passage above and answer the following questions in English . Your answers must relate exclusively to the passage and convey all the relevant information provided.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "What products will be restricted?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "What limitation will there be on these products?"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "What measure is being taken in primary schools?"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "Why are 30 minutes mentioned?"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "What will school caterers have to bear in mind?"
+     }
+    ],
+    "shared": false,
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "L-6SP02-JUN12-06.png",
+    "size": [
+     794,
+     850
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6SP02-JUN12-06-ms.png",
+    "ms_size": [
+     689,
+     695
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN12-07",
+    "q": 7,
+    "marks": 10,
+    "stem": "Texto 7 ¿Dónde está el tesoro? ‘Geocaching’ es un fenómeno relativamente nuevo. Es un juego de aventura con navegación por satélite. La idea básica es que individuos y organizaciones esconden los tesoros por todo el mundo y se comparten las localizaciones (coordenadas) de estos escondites * en Internet, permitiendo que otros compañeros Geocachers busquen su tesoro con la ayuda de su GPS. Es aparentemente fácil. Pero una cosa es saber las coordenadas donde se encuentra el tesoro y otra totalmente diferente es llegar allí. La localización de un tesoro puede resultar muy problemática. Un tesoro localizado en un alto precipicio rocoso puede ser difícil de encontrar. Otros tesoros pueden exigir largas jornadas de excursionismo. Los tesoros pueden encontrarse en ciudades, dentro y fuera de edificios, enterrados o no. Localizar un tesoro en un ambiente urbano puede ser un gran desafío a pesar de la exactitud de un GPS. Las reglas son muy simples: encuentras un escondite, escribes como mínimo la fecha y la hora en el Libro de Visitas. Si coges algo del tesoro, hay que dejar algo a cambio. Un tesoro puede tomar formas muy distintas. En un escondite grande podría haber: mapas, libros, un CD, videos, cuadros, joyas, juegos o aun dinero. Las reglas no permiten que se mueva el escondite porque los dueños responsables inspeccionan sus tesoros de vez en cuando para leer el Libro de Visitas. A veces hay una nota con el tesoro que contiene instrucciones de moverlo a otro sitio e indicar en la red las coordenadas de su nueva ubicación. Estos tesoros se llaman “trotamundos” y son artículos especiales que debes mover de escondite en escondite. Un ejemplo de esto es un Mr. Potato que ya ha viajado de Australia a Arizona. Contesta estas preguntas en español . En la medida de lo posible, debes utilizar tus propias palabras .",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "¿Por qué necesitas Internet y GPS para hacer ‘geocaching’?"
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "¿Qué problemas pueden afrontar los que buscan tesoros en el medio rural?"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "En la ciudad el GPS no siempre revela la locación exacta de un tesoro, ¿por qué?"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "¿Por qué hay un libro en cada escondite?"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "¿Por qué un buscador dejaría un objeto en un escondite?"
+     },
+     {
+      "part": "f",
+      "marks": 1,
+      "text": "¿Qué está prohibido?"
+     },
+     {
+      "part": "g",
+      "marks": 2,
+      "text": "¿Qué tienes que hacer si encuentras un “trotamundos”? TOTAL FOR SECTION B = 20 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 10,
+    "pages": [
+     10,
+     11
+    ],
+    "img": "L-6SP02-JUN12-07.png",
+    "size": [
+     794,
+     1586
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6SP02-JUN12-07-ms.png",
+    "ms_size": [
+     689,
+     1283
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN12-08",
+    "q": 8,
+    "marks": 30,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "SECTION C: WRITING Texto 8 Descarga el estrés con una guerra de almohadas Para liberar tensiones, ayer se reunieron cerca de 300 personas en Valencia en un evento más o menos espontáneo. Durante diez minutos, participantes de todas las edades se golpearon entre ellos con sólo dos reglas fundamentales: no agredir a nadie que no tuviera el ‘arma’ (la almohada) en la mano y consumir todo el estrés acumulado a base de risas y diversión. Estuviste presente en una guerra de almohadas pública y decides escribir un reportaje sobre el evento. Debes escribir 200–220 palabras y debes incluir: • lo que viste • la reacción de uno de los participantes • por qué sufrimos de estrés • lo que se puede hacer para evitar el estrés. TOTAL FOR SECTION C = 30 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "img": "L-6SP02-JUN12-08.png",
+    "size": [
+     794,
+     824
+    ],
+    "ms_page": 8,
+    "ms_img": "L-6SP02-JUN12-08-ms.png",
+    "ms_size": [
+     689,
+     49
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6SP02",
+  "series": "JUN13",
+  "qp": "LEG-6SP02-QP-JUN13.pdf",
+  "ms": "LEG-6SP02-MS-JUN13.pdf",
+  "ins": null,
+  "total": 70,
+  "items": [
+   {
+    "id": "L-6SP02-JUN13-01",
+    "q": 1,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Escucha este reportaje. Escoge la terminación correcta para estas frases. Pon una equis en la casilla apropiada. Puede dañar la salud beber… A cuatro o cinco tipos de alcohol diferentes B más de los niveles aconsejados C mucho en poco tiempo (ii) Cuando salen a beber… A las mujeres se comportan peor que los hombres B muchos hacen actividades arriesgadas C muchos visitan las tiendas de vino y licores (iii) La industria de las bebidas alcohólicas… A es muy fuerte B presenta una imagen positiva del alcohol C necesita más regulación (iv) Los jóvenes… A se encuentran en situaciones donde es difícil no beber B piensan que son atractivos cuando beben C consumen demasiado alcohol 2"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-6SP02-JUN13-01.png",
+    "size": [
+     879,
+     846
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6SP02-JUN13-01-ms.png",
+    "ms_size": [
+     690,
+     287
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN13-02",
+    "q": 2,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Texto 2 – Chupa-chups Escucha este programa de radio. ¿Cuáles de las siguientes declaraciones son correctas? Pon una equis en las cuatro casillas apropiadas. A El número de Chupa-chups vendido ha incrementado B Los Chupa-chups son una alternativa a los cigarrillos C Los Chupa-chups son caros en los bares D Ahora hay más basura en los bares E Los Chupa-chups pueden causar accidentes F Las autoridades han prohibido los Chupa-chups en los bares G A todos les molesta el humo de los cigarrillos H Es difícil respirar bien en los bares"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-6SP02-JUN13-02.png",
+    "size": [
+     879,
+     683
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6SP02-JUN13-02-ms.png",
+    "ms_size": [
+     690,
+     73
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN13-03",
+    "q": 3,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Texto 3 – Dormir bien Escucha este podcast. Luego lee el siguiente resumen del extracto. Rellena los espacios en blanco con la palabra adecuada de la lista de abajo, según lo que oyes . Es fácil (a) .............................................................. la importancia del sueño. Algunas personas regularmente pasan la noche despiertas. Hay (b) .............................................................. que se puede intentar para solucionar el problema. Una idea es (c) .............................................................. temprano. Algunos piensan que la posición de (d) .............................................................. afecta al sueño. acostarse cenar las estrellas los muebles mucho olvidar poco reconocer 4"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-6SP02-JUN13-03.png",
+    "size": [
+     879,
+     506
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6SP02-JUN13-03-ms.png",
+    "ms_size": [
+     690,
+     555
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN13-04",
+    "q": 4,
+    "marks": 8,
+    "stem": "Texto 4 – Enrique Iglesias Escucha esta entrevista con el cantante, Enrique Iglesias. Contesta las siguientes preguntas en español:",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "¿Qué ha recibido de uno de sus padres?"
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "¿Qué dice sobre estar solo? Da dos ideas. (ii) ............................................................................................................................................................................................................................................................................"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "¿Por qué hablan sobre el supermercado?"
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "¿Qué nos dice sobre el comportamiento de una de sus fans?"
+     },
+     {
+      "part": "e",
+      "marks": 2,
+      "text": "¿Qué dice sobre su familia? Da dos ideas. (ii) ............................................................................................................................................................................................................................................................................ TOTAL FOR SECTION A = 20 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5,
+     6
+    ],
+    "img": "L-6SP02-JUN13-04.png",
+    "size": [
+     879,
+     734
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6SP02-JUN13-04-ms.png",
+    "ms_size": [
+     690,
+     960
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN13-05",
+    "q": 5,
+    "marks": 5,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 5,
+      "text": "SECTION B: READING Texto 5 Lee el siguiente blog y responde a las preguntas. Prefiero viajar… Flavita En avión, prefiero ir en el medio y así ¡no veo nada de nada! Parece que el avión está detenido, siempre en el mismo lugar, salvo por las turbulencias que me hacen sentirme mal. Y pasar horas dentro de un avión, me muero de aburrimiento. Yo lo odio. Carlos Por mi parte he volado en avión y me encanta mientras la aerolínea tenga buen servicio, la comida no sea desagradable, no haya demasiada turbulencia, los aterrizajes sean suaves, me toque en la ventanilla y que haya buenas películas y música. Si no, entonces volar es horrible. Justin Yo la verdad prefiero viajar en autobús, aunque sea más lento y el viaje no es siempre muy cómodo, pero no pasa nada. Me siento más seguro; en avión, siento como si me fuera a caer. Lo único que me gusta del avión es cuando va a aterrizar y ves toda la ciudad. Paula Prefiero viajar en tren, ligera de equipaje y no durante las horas punta. No me gusta la mala educación de los viajeros que no esperan a que uno se baje y entran empujando a los que abandonan el tren. La ley de la selva se impone. 6 Según lo que has leído, decide a quién se refieren las siguientes afirmaciones. Pon una equis en la casilla apropiada. Una persona puede tener más de una equis. A B C D Flavita Carlos Justin Paula A veces cuando viajo, me faltan cosas que hacer. (ii) No veo mucha cortesía mientras viajo. (iii) Todo tiene que ser perfecto para un buen viaje. (iv) No me gusta mirar por la ventanilla. No me molesta viajar despacio."
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8
+    ],
+    "img": "L-6SP02-JUN13-05.png",
+    "size": [
+     879,
+     1456
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6SP02-JUN13-05-ms.png",
+    "ms_size": [
+     690,
+     366
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN13-06",
+    "q": 6,
+    "marks": 5,
+    "stem": "Texto 6 El empleo y las redes sociales Con un número amplio de solicitantes para cada puesto de trabajo, es cada vez más natural que las empresas usen las diferentes redes sociales en los procesos de selección de personal. Sin embargo puede ser complicado localizarte en una búsqueda (sobre todo si tienes un apellido común) así que lo mejor es dar al jefe de personal algunos enlaces a sitios donde puede encontrar más información sobre ti. Las redes sociales pueden mostrar muchos aspectos de ti, y mantenerte fuera de ellas no es una opción. La ausencia ya no es interpretada como discreción, sino en términos negativos. Hay que ser profesional: las fotos en bañador son para el ámbito personal y los comentarios sobre puestos o empresas en las que se ha trabajado anteriormente pueden ser peligrosos. Y no olvides que un empleador va a preocuparse si en todas tus fotos apareces con una copa en la mano. Read the passage above and answer the following questions in English . Your answers must relate exclusively to the passage and convey all the relevant information.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Why are employers turning to social networking sites?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "How can candidates help potential employers?"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "What type of action is inadvisable?"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "What should you avoid writing on these sites?"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "What would worry an employer? 8"
+     }
+    ],
+    "shared": false,
+    "page": 8,
+    "pages": [
+     8,
+     10
+    ],
+    "img": "L-6SP02-JUN13-06.png",
+    "size": [
+     879,
+     932
+    ],
+    "ms_page": 7,
+    "ms_img": "L-6SP02-JUN13-06-ms.png",
+    "ms_size": [
+     690,
+     634
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN13-07",
+    "q": 7,
+    "marks": 10,
+    "stem": "Texto 7 ¡Besos, besos! Miles de estudiantes de secundaria y universitarios realizaron el miércoles en Santiago una original protesta denominada ‘besatón’, en la que las parejas se besaron durante 1.800 segundos (30 minutos) para exigir mejoras para la educación pública en Chile. La singular protesta se concentró en la céntrica Plaza de Armas de Santiago, donde parejas se besaron simultáneamente, a la orden de los organizadores, en un ambiente pacífico. “Convocamos la ‘besatón’ mediante las redes sociales. Elegimos los besos porque son una entrega de compromiso y queremos que el Estado se comprometa con la educación, y que ponga pasión porque la educación es un derecho. Esto se refleja en nuestro eslogan ‘Con pasión por la educación’”, dijo Emma Luza, una dirigente estudiantil. Los estudiantes persiguen reformas profundas en la educación pública, como el aumento del presupuesto educativo, y el fin del esquema que permite a algunas universidades privadas recibir fondos estatales y no pagar impuestos, con el argumento de no ser rentables económicamente. “No queremos que el sueño profesional de un hijo sea una pesadilla financiera para sus padres o una pesada carga para los nuevos profesionales”. Desde mediados de diciembre los estudiantes universitarios y de secundaria han organizado diversas protestas tanto en la capital como en las provincias. Ha habido dos manifestaciones que, según los organizadores, reunieron a unos 80.000 universitarios y estudiantes de secundaria que marcharon por el centro de Santiago. Ante la presión de las protestas, el presidente Sebastián Piñera presentó el miércoles lo que el gobierno denominó el Gran Acuerdo Nacional de Educación, que incluye la inyección de 4.000 millones de dólares al sector, un aumento de casi el 80% de las becas y la creación de una superintendencia de Educación. Pero la propuesta gubernamental fue rechazada por los sindicatos de estudiantes y profesores, que anunciaron una huelga nacional para el próximo 14 de julio. 10 Contesta estas preguntas en español . En la medida de lo posible, debes utilizar tus propias palabras .",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "¿Qué objetivo tienen las protestas?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "¿Para qué se utilizó Internet?"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "¿Por qué era muy apropiada esta forma de protesta?"
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "Sin reformas ¿quiénes tendrán que pagar el coste de la educación?"
+     },
+     {
+      "part": "e",
+      "marks": 2,
+      "text": "¿Cómo sabemos que las protestas son muy populares? Da dos ideas. (ii) ............................................................................................................................................................................................................................................................................"
+     },
+     {
+      "part": "f",
+      "marks": 2,
+      "text": "¿Cómo va a responder el gobierno a las protestas? Da dos ideas. (ii) ............................................................................................................................................................................................................................................................................"
+     },
+     {
+      "part": "g",
+      "marks": 1,
+      "text": "¿Cómo van a apoyar los profesores a los estudiantes? TOTAL FOR SECTION B = 20 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 10,
+    "pages": [
+     10,
+     11,
+     12
+    ],
+    "img": "L-6SP02-JUN13-07.png",
+    "size": [
+     879,
+     1939
+    ],
+    "ms_page": 7,
+    "ms_img": "L-6SP02-JUN13-07-ms.png",
+    "ms_size": [
+     690,
+     1892
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN13-08",
+    "q": 8,
+    "marks": 30,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "SECTION C: WRITING Texto 8 Expansión internacional de Desigual La empresa de moda ‘Desigual’ se caracteriza por sus diseños optimistas y llenos de color. La empresa inició su actividad en 1984 con objetivos claros: lograr un producto original, divertido y diferenciado a precios razonables. El primer eslogan que eligió fue ‘Desigual, no es lo mismo’, y sigue siendo, casi treinta años después, la filosofía de la marca. Actualmente la empresa está trabajando de modo intenso en la apertura de tiendas en el extranjero. Una nueva tienda de moda acaba de abrirse en tu ciudad y decides escribir un artículo para el periódico local sobre la moda. Debes escribir 200 – 220 palabras y debes incluir: • una descripción del día en que la nueva tienda abrió sus puertas • el impacto que tendrá la tienda en la comunidad • la importancia que tiene la moda para los jóvenes • tus consejos sobre qué hacer con la ropa vieja que ya no quieres. 12 14 TOTAL FOR SECTION C = 30 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "img": "L-6SP02-JUN13-08.png",
+    "size": [
+     879,
+     1236
+    ],
+    "ms_page": 10,
+    "ms_img": "L-6SP02-JUN13-08-ms.png",
+    "ms_size": [
+     690,
+     100
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6SP02",
+  "series": "JUN14",
+  "qp": "LEG-6SP02-QP-JUN14.pdf",
+  "ms": "LEG-6SP02-MS-JUN14.pdf",
+  "ins": null,
+  "total": 70,
+  "items": [
+   {
+    "id": "L-6SP02-JUN14-01",
+    "q": 1,
+    "marks": 4,
+    "stem": "Escucha este podcast sobre la lectura. Escoge la terminación correcta para estas frases. Pon una equis en la casilla apropiada.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Al leer se puede aprender … sobre el mundo (ii) una lengua extranjera (iii) a ser feliz"
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Puede ser útil leer un libro … que ya conoces (ii) interesante (iii) recomendado por un amigo"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "El texto debería … tratar de los sentimientos (ii) basarse en las noticias (iii) reflejar tus gustos"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "La lectura debería … hacerse regularmente (ii) cambiar tus opiniones (iii) ser divertida"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6SP02-JUN14-01.png",
+    "size": [
+     794,
+     742
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN14-02",
+    "q": 2,
+    "marks": 4,
+    "stem": "Texto 2: Las alergias Escucha este podcast. ¿Cuáles de las siguientes declaraciones son correctas? Pon una equis en las cuatro casillas apropiadas.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Muchas sustancias sólo provocan alergias en una minoría de personas"
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Hay medicamentos que puedes usar para combatir las alergias"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Algunas partes del cuerpo nunca sufren síntomas de alergia"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Algunos síntomas pueden ser muy serios"
+     },
+     {
+      "part": "e",
+      "marks": 0,
+      "text": "Puede ser difícil curar las alergias"
+     },
+     {
+      "part": "f",
+      "marks": 0,
+      "text": "A veces una persona con una alergia caerá inconsciente"
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "La propensión a sufrir alergias normalmente viene de los padres"
+     },
+     {
+      "part": "h",
+      "marks": 0,
+      "text": "Los hermanos tendrán las mismas alergias"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-6SP02-JUN14-02.png",
+    "size": [
+     794,
+     439
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN14-03",
+    "q": 3,
+    "marks": 4,
+    "stem": "Texto 3: El monopatín Escucha este programa de radio. Luego lee el siguiente resumen del extracto. Rellena los espacios en blanco con la expresión adecuada de la lista de abajo, según lo que oyes .",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Este deporte es cada vez más ............................................................................................. ."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Es más ............................................................................................. practicarlo en un sitio adecuado."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Es posible ............................................................................................. al practicar este deporte."
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Muchos accidentes pasan entre los ............................................................................................. . caro principiantes ganar dinero seguro morir divertido popular mayores"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-6SP02-JUN14-03.png",
+    "size": [
+     794,
+     435
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN14-04",
+    "q": 4,
+    "marks": 8,
+    "stem": "Texto 4: La ‘app’ de la verdad Escucha esta entrevista sobre una ‘app’ que verifica si los anuncios dicen la verdad. Contesta las siguientes preguntas en español :",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "¿Cómo se usa esta aplicación?"
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "¿Qué información básica presenta la aplicación? Da 2 ideas. (ii) ..........................................................................................................................................................................................................................................................................."
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "¿Por qué es útil esta aplicación?"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "¿Qué puedes ver en la segunda pantalla?"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "¿Cómo se puede responder a la información?"
+     },
+     {
+      "part": "f",
+      "marks": 1,
+      "text": "La aplicación, ¿cómo respeta la privacidad de sus usuarios?"
+     },
+     {
+      "part": "g",
+      "marks": 1,
+      "text": "¿Cómo ve el futuro el señor entrevistado? TOTAL FOR SECTION A = 20 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "L-6SP02-JUN14-04.png",
+    "size": [
+     794,
+     658
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN14-05",
+    "q": 5,
+    "marks": 5,
+    "stem": "SECTION B: READING Texto 5 Los incendios forestales Menorca Tras indicios que parecen indicar que los incendios habrían sido provocados a propósito, se inicia una rigurosa investigación para identificar a un posible autor. Las policías locales patrullan los espacios naturales con el fin de detectar la actividad del posible pirómano y así tratar de disuadirle de iniciar otros fuegos. Galicia Varios incendios forestales se mantienen hoy activos. De otros dos que ya están controlados, el más importante se inició ayer y ha quedado controlado durante la mañana de hoy, tras la participación en su extinción de nueve agentes forestales, diez helicópteros y siete aviones. Cantabria La persistencia de la sequía, con suelos muy resecos por la escasez de lluvias, ha provocado que se disparen los incendios forestales. Según los ingenieros técnicos forestales, “la mejor manera de apagar un incendio es que no se produzca”. A pesar de esto las autoridades han bajado el presupuesto en materia de prevención. Andalucía Cinco personas resultaron heridas en el incendio en la zona montañosa que domina las famosas playas de la Costa del Sol, muy apreciadas por los turistas extranjeros. El alcalde de Ojén habla de la falta de concienciación de la ciudadanía. “Encender barbacoas y tirar colillas puede provocar incendios”. Según lo que has leído, decide a qué lugar se refieren las siguientes afirmaciones. Pon una equis en la casilla apropiada. Un lugar puede tener más de una equis. Menorca Galicia Cantabria Andalucía",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "El clima es responsable de los incendios."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Se necesita mucho equipo para luchar contra los incendios."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Se va a gastar menos dinero en evitar los incendios."
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Algunos incendios no son accidentales."
+     },
+     {
+      "part": "e",
+      "marks": 0,
+      "text": "Hay gente que no entiende los riesgos de sus acciones."
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "L-6SP02-JUN14-05.png",
+    "size": [
+     794,
+     1187
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN14-06",
+    "q": 6,
+    "marks": 5,
+    "stem": "Texto 6 Atasco en el techo del mundo El Everest se ha convertido en un “parque temático” con grupos de alpinistas escalando la montaña para beneficiar a alguna organización benéfica. Recientemente un alpinista alemán se encontró entre un grupo de 300 personas para subir al Everest: “La multitud que vi superó cualquier cosa que hubiera visto en mis 50 años.” Las expediciones comerciales cobran 70.000 dólares por persona y atacan la montaña en masa. Una cuerda fija hasta la cima y un cilindro de oxígeno que rebaja los efectos de la altura explican el milagro: que hombres y mujeres sin experiencia conquisten el Everest. Los expertos aseguran que una bajada rápida es sinónimo de seguridad. Pero cuando hay una sola cuerda y tanta gente, estás atrapado en una cola y esto ha producido muchas muertes. “No quiero ni pensar qué ocurrirá el día que se rompa una cuerda fija, o el día que el tiempo cambie de imprevisto.” Read the passage above and answer the following questions in English . Your answers must relate exclusively to the passage and convey all the relevant information provided.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Why are many people climbing Everest?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "What surprised the German climber?"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "What has made the summit more accessible?"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "According to experts, what has caused the death of some climbers?"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "Give one other risk that is mentioned."
+     }
+    ],
+    "shared": false,
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "L-6SP02-JUN14-06.png",
+    "size": [
+     794,
+     798
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN14-07",
+    "q": 7,
+    "marks": 10,
+    "stem": "Texto 7 Hora de legalizar Nadie les hace mucho caso y, sin embargo, los uruguayos fueron entre los primeros en aprobar el voto femenino y la educación gratuita. Legislaron el divorcio setenta años antes que España. Y ahora van a legalizar la marihuana. La medida tiene en parte un sentido económico. La marihuana mueve en ese país unos 75 millones de dólares ilegales al año. Tiene más sentido que reciban ese dinero los campesinos, para que la cultiven legalmente y paguen impuestos al estado. ¿Escandaloso? Pues también hay alcoholismo y nadie quiere cerrar los viñedos franceses o las destilerías de whisky en Escocia. Pero el objetivo principal de la legalización es mejorar la seguridad. Los traficantes de drogas tienen dinero y armas, corrompen todo lo que tocan: hay problemas endémicos en Colombia y una guerra con cincuenta mil muertos en México. El gobierno uruguayo considera crear un registro de consumidores con un límite de consumo legal. De hecho, un modelo parecido ya funciona en España, aunque por iniciativa privada y en voz bajita. En Cataluña hay asociaciones cuyos socios se inscriben con carnet de identidad y foto, y no pueden comprar más de 72 gramos al mes, el límite legal para consumidores. Así, los consumidores de droga dejan de financiar a traficantes ilegales. Una de esas asociaciones ha ido más allá. Ha propuesto pagarle al ayuntamiento de una ciudad de la región 1,3 millones de euros y crear 40 puestos de trabajo si le permiten instalarse en ese municipio. Lo que persiguen todas estas iniciativas no es promover la drogodependencia ni montar una gran fiesta. Su objetivo común es separar las drogas de las armas (estas, por cierto, son muy legales en el mayor consumidor de drogas del mundo, EE.UU.). El consumo de drogas puede ser un problema grave, pero es el tipo de problema que trata el Servicio de Salud Pública, no la policía, y menos los ejércitos. Quizás deberíamos preocuparnos, puesto que cuando los uruguayos aprueban algo, tarde o temprano los sigue el resto del mundo. Contesta estas preguntas en español . En la medida de lo posible, debes utilizar tus propias palabras .",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "¿En qué país va a ser legal la marihuana?"
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "¿Quiénes obtendrán beneficio económico de la legalización? Da dos ideas. (ii) ..........................................................................................................................................................................................................................................................................."
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "¿Por qué se mencionan Francia y Escocia?"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "Según el artículo, ¿qué tienen en común Colombia y México?"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "¿Por qué se mencionan 72 gramos?"
+     },
+     {
+      "part": "f",
+      "marks": 1,
+      "text": "¿Qué beneficio obtendría una comunidad de la creación de una asociación de consumidores?"
+     },
+     {
+      "part": "g",
+      "marks": 2,
+      "text": "¿Qué 2 cosas dice el autor sobre los Estados Unidos? (ii) ..........................................................................................................................................................................................................................................................................."
+     },
+     {
+      "part": "h",
+      "marks": 1,
+      "text": "Según el autor, ¿qué tipo de persona(s) debería ocuparse del problema de las drogas? TOTAL FOR SECTION B = 20 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 10,
+    "pages": [
+     10,
+     11
+    ],
+    "img": "L-6SP02-JUN14-07.png",
+    "size": [
+     794,
+     1872
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN14-08",
+    "q": 8,
+    "marks": 30,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "SECTION C: WRITING Texto 8 El hospital y el trabajo escolar Clases. Deberes. Proyectos especiales. Incluso para los alumnos que no tienen problemas de salud no es fácil completar todo lo necesario. Entonces, ¿qué ocurre cuando uno se ve obligado a perderse muchas clases debido a una enfermedad o un accidente? Aunque puede ser difícil concentrarse, estudiar puede hacerte olvidar los problemas durante un rato. Tener más tiempo para aprender nuevas habilidades puede ser una forma estupenda de sentirte bien. Tienes un(a) amigo(-a) español(a) que ha tenido un accidente y no puede volver al colegio durante un mes. Decides escribirle una carta. Debes escribir 200–220 palabras y debes incluir: • tu reacción ante su accidente • una descripción de una vez cuando tú no podías ir al colegio • cómo tu amigo(-a) puede integrar sus estudios con su tratamiento • la ayuda que sus amigos pueden ofrecerle TOTAL FOR SECTION C = 30 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "img": "L-6SP02-JUN14-08.png",
+    "size": [
+     794,
+     921
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6SP02",
+  "series": "JUN15",
+  "qp": "LEG-6SP02-QP-JUN15.pdf",
+  "ms": "LEG-6SP02-MS-JUN15.pdf",
+  "ins": null,
+  "total": 70,
+  "items": [
+   {
+    "id": "L-6SP02-JUN15-01",
+    "q": 1,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Escucha esta entrevista con un profesor y un alumno en un área remota. Escoge la terminación correcta para estas frases. Pon una equis en la casilla apropiada. Decidió enseñar en esta región porque… A odiaría enseñar en una gran ciudad B antes los jóvenes de allí no iban a clase C estaría bien pagado (ii) En su clase hay… A alumnos de edades diferentes B muchos problemas de disciplina C quince alumnos (iii) Organiza… A clases de higiene B dos actividades a la vez C los estudiantes en orden alfabético (iv) El padre de Juan… A es médico B le ayuda a estudiar C no sabe leer 2"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-6SP02-JUN15-01.png",
+    "size": [
+     879,
+     844
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6SP02-JUN15-01-ms.png",
+    "ms_size": [
+     689,
+     223
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN15-02",
+    "q": 2,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Texto 2: Carriles bici Escucha este reportaje. ¿Cuáles de las siguientes declaraciones son correctas? Pon una equis en las cuatro casillas apropiadas. A La presentación tuvo lugar al aire libre B El uso del transporte público ha disminuido C El tráfico en Asunción es problemático D Se explicó cuánto tiempo va a durar el proyecto E El proyecto costará mucho F Han construido carriles bici en todas las calles principales G Mucha gente trabaja cerca de los carriles bici H Se necesita explicar a los residentes cómo usar los carriles bici"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-6SP02-JUN15-02.png",
+    "size": [
+     879,
+     694
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6SP02-JUN15-02-ms.png",
+    "ms_size": [
+     689,
+     122
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN15-03",
+    "q": 3,
+    "marks": 4,
+    "stem": "Texto 3: Los amigos Escucha este podcast. Luego lee el siguiente resumen del extracto. Rellena los espacios en blanco con la expresión adecuada de la lista de abajo, según lo que oyes .",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Un amigo organizó ............................................................................................. ."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Para la señora era ............................................................................................. decidir si iría o no."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "La señora encontró que ............................................................................................. había cambiado."
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "La próxima vez no ............................................................................................. . un viaje fácil irá nadie se quejará todo el mundo una reunión difícil 4"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-6SP02-JUN15-03.png",
+    "size": [
+     879,
+     537
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6SP02-JUN15-03-ms.png",
+    "ms_size": [
+     689,
+     222
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN15-04",
+    "q": 4,
+    "marks": 8,
+    "stem": "Texto 4: Sergio Pérez Escucha esta entrevista con el conductor de Fórmula 1 mexicano. Contesta las siguientes preguntas en español .",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "¿Cuántos conductores llegaron al final antes de Sergio en su primera carrera?"
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "¿Cómo se siente Sergio al comenzar esta temporada? Da 2 ideas . (ii) ............................................................................................................................................................................................................................................................................"
+     },
+     {
+      "part": "c",
+      "marks": 2,
+      "text": "¿Por qué tienen los mexicanos tanto interés en Sergio? Da 2 ideas . (ii) ............................................................................................................................................................................................................................................................................"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "¿Por qué tiene el apodo “Checo”?"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "¿Cómo fueron los primeros años de competición para Sergio?"
+     },
+     {
+      "part": "f",
+      "marks": 1,
+      "text": "¿Qué tienen que hacer los nuevos conductores de Fórmula 1 para tener éxito? TOTAL FOR SECTION A = 20 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5,
+     6
+    ],
+    "img": "L-6SP02-JUN15-04.png",
+    "size": [
+     879,
+     791
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6SP02-JUN15-04-ms.png",
+    "ms_size": [
+     689,
+     777
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN15-05",
+    "q": 5,
+    "marks": 5,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 5,
+      "text": "SECTION B: READING Texto 5 Servicios de sanidad La gripe El ayuntamiento quiere que la población adopte el hábito de vacunarse anualmente contra la gripe. El objetivo de la vacuna es disminuir la frecuencia de la enfermedad en la población con factores de riesgo y personas mayores y reducir las hospitalizaciones de neumonías por la gripe. La obesidad El aumento en las enfermedades crónicas como la obesidad y la diabetes está relacionado con el escaso consumo de frutas y verduras y el sedentarismo, además del consumo de alcohol, hábitos que pueden ser modificados sencillamente. Prevenir estas enfermedades es importante para evitar una futura escalada de los costes sanitarios. La fatiga crónica Una infección vírica y mucho estrés pueden predisponer a uno a desarrollar un síndrome de fatiga crónica, pero los científicos siguen sin saber con seguridad qué es lo que lo provoca. Causa síntomas físicos, como dolor de cabeza, y también síntomas emocionales, como pérdida de interés en las actividades favoritas. Las infecciones El lavado de manos es el procedimiento más importante, seguro, sencillo, barato y eficaz para la prevención y el control de las infecciones. La falta de higiene de manos entre los que trabajan en los centros de salud causa un aumento de la estancia hospitalaria poniendo en riesgo la seguridad de los pacientes. 6 Según lo que has leído, decide a qué se refieren las siguientes afirmaciones. Pon una equis en la casilla apropiada. Un problema de salud puede tener más de una equis. A B C D La gripe La La fatiga Las obesidad crónica infecciones No se entienden precisamente las causas. (ii) El tratamiento podría ser más caro en el futuro. (iii) Puedes sufrir tanto mentalmente como físicamente. (iv) Se ofrece un servicio a la gente vulnerable. Los que ayudan pueden ser el problema."
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8
+    ],
+    "img": "L-6SP02-JUN15-05.png",
+    "size": [
+     879,
+     1538
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6SP02-JUN15-05-ms.png",
+    "ms_size": [
+     689,
+     268
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN15-06",
+    "q": 6,
+    "marks": 5,
+    "stem": "Texto 6 Moda inteligente El innovador catalán, Xavier Verdaguer, ha creado una serie de productos que fusionan moda española y tecnología estadounidense. Hay unos zapatos con un GPS que se encarga de hacer vibrar el pie derecho o izquierdo en función de hacia dónde tenga que girar la persona para llegar a su destino. Otros diseños son una chaqueta con un teclado para el teléfono en la manga, un casco de moto que permite navegar por Internet y un bolso que recarga móviles utilizando energía solar. Obsesionado con que la tecnología quede oculta tras el diseño, Verdaguer explica que estos productos son casi invisibles. Considera que en Estados Unidos es más fácil hablar de innovación, ya que hay profesionales que sólo se dedican a esto. Por eso, cada año da la oportunidad a una docena de talentos de diferentes edades de viajar allí a presentar sus propuestas a un grupo de inversores. Read the passage above and answer the following questions in English . Your answers must relate exclusively to the passage and convey all the relevant information provided.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "How do the shoes use GPS?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Describe one other invention."
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "What is most important for the designer?"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "Why is the USA a good place for new inventions?"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "What does Verdaguer do for other designers? 8"
+     }
+    ],
+    "shared": false,
+    "page": 8,
+    "pages": [
+     8,
+     10
+    ],
+    "img": "L-6SP02-JUN15-06.png",
+    "size": [
+     879,
+     953
+    ],
+    "ms_page": 6,
+    "ms_img": "L-6SP02-JUN15-06-ms.png",
+    "ms_size": [
+     689,
+     569
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN15-07",
+    "q": 7,
+    "marks": 10,
+    "stem": "Texto 7 Invertir en los jóvenes En España hay más de un millón de jóvenes que no han terminado la secundaria. En un momento en que la tasa de desempleo entre los menores de 25 años es del 52,3 % carecer de estudios puede ser un pasaporte al paro y la exclusión social. Por eso hay que celebrar el nuevo modelo de formación profesional. El nuevo sistema incluye dos formas de acceder a una calificación técnica: la primera es a través de la “Formación Profesional Dual”, en la que al menos un tercio de los estudios ha de realizarse en forma de prácticas en empresas colaboradoras. La segunda forma es directamente a través de una empresa, mediante un nuevo “Contrato de Aprendizaje” de entre uno y tres años de duración. Las empresas pueden ofrecer este Contrato de Aprendizaje a jóvenes de entre 16 y 30 años, aunque se anunció que, en el futuro, cuando la situación económica mejore, la edad máxima será de 25 años. Los jóvenes tendrán una remuneración equivalente al salario mínimo profesional. Al término del contrato, los jóvenes obtendrán un certificado de profesionalidad, pero si quieren obtener un título de Formación Profesional deberán completar estudios en un centro educativo también. Se espera que este contrato ofrezca una solución a largo plazo a los jóvenes que ahora están en paro y que de otro modo tendrían todas las puertas cerradas, pero el éxito dependerá de la situación económica. A diferencia de los jóvenes que optan por el Contrato de Aprendizaje, los que eligen la Formación Profesional Dual no tienen garantizado que las prácticas que realizan en las empresas estén remuneradas. Es una contradicción que debería corregirse. El nuevo sistema está inspirado en el modelo alemán, que ha dado excelentes resultados en ese país. Todos los analistas consideran que la clave del éxito en España es la colaboración de las empresas y es de esperar que reconozcan los enormes beneficios que podrían sacar de esa formación. 10 Contesta estas preguntas en español . En la medida de lo posible, debes utilizar tus propias palabras .",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "¿A qué se refiere la cifra 52,3 %?"
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Según el texto, ¿por qué son importantes las calificaciones? Da 2 ideas. (ii) ............................................................................................................................................................................................................................................................................"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "¿Quiénes no se beneficiarán del Contrato de Aprendizaje en el futuro, cuando la situación económica mejore?"
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "Cita dos razones por las que un joven optaría por el Contrato de Aprendizaje. (ii) ............................................................................................................................................................................................................................................................................"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "¿Por qué preferirían algunas empresas la Formación Profesional Dual?"
+     },
+     {
+      "part": "f",
+      "marks": 1,
+      "text": "¿Por qué se adoptó esta nueva manera de ofrecer prácticas laborales?"
+     },
+     {
+      "part": "g",
+      "marks": 2,
+      "text": "Según los expertos, ¿qué necesitan hacer las empresas? Y, ¿por qué? TOTAL FOR SECTION B = 20 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 10,
+    "pages": [
+     10,
+     11,
+     12
+    ],
+    "img": "L-6SP02-JUN15-07.png",
+    "size": [
+     879,
+     1909
+    ],
+    "ms_page": 7,
+    "ms_img": "L-6SP02-JUN15-07-ms.png",
+    "ms_size": [
+     689,
+     892
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN15-08",
+    "q": 8,
+    "marks": 30,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "SECTION C: WRITING Texto 8 El voluntariado de España hace planes para las vacaciones Playa, montaña, un país lejano… Muchas personas ya han hecho sus planes o están disfrutando de sus vacaciones. Las organizaciones de voluntariado de España también tienen sus propios planes y actividades específicas para el verano. Los campos de trabajo, campamentos de verano y el turismo solidario son las propuestas más habituales para pasar un verano conociendo a gente nueva, divirtiéndose, acercándose a una realidad diferente y colaborando en proyectos. Acabas de pasar el verano trabajando como voluntario. Decides escribir un reportaje para la revista de tu colegio. Debes escribir 200–220 palabras y debes mencionar: • por qué decidiste trabajar como voluntario durante las vacaciones, • una descripción de lo que hiciste durante el verano, • lo que harás en el futuro para apoyar esta organización, • lo positivo y/o lo negativo de pasar el verano trabajando. 12 14 TOTAL FOR SECTION C = 30 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "img": "L-6SP02-JUN15-08.png",
+    "size": [
+     879,
+     1165
+    ],
+    "ms_page": 8,
+    "ms_img": "L-6SP02-JUN15-08-ms.png",
+    "ms_size": [
+     689,
+     535
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6SP02",
+  "series": "JUN16",
+  "qp": "LEG-6SP02-QP-JUN16.pdf",
+  "ms": "LEG-6SP02-MS-JUN16.pdf",
+  "ins": null,
+  "total": 70,
+  "items": [
+   {
+    "id": "L-6SP02-JUN16-01",
+    "q": 1,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Escucha este podcast sobre la educación en España. Escoge la terminación correcta para estas frases. Pon una equis en la casilla apropiada. El gobierno quiere… A priorizar la educación de los niños. B que las universidades paguen más. C reducir el número de escuelas. (ii) En la universidad… A madurarás mucho. B hay ceremonias impresionantes. C tienes que pagar muchas cosas. (iii) Los estudiantes de hoy… A se graduarán más tarde. B tendrán que vivir más tiempo con sus padres. C pasarán más años en la universidad. (iv) Los padres… A aprendían menos que sus hijos. B tenían menos oportunidades que sus hijos. C pagaban menos que sus hijos."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-6SP02-JUN16-01.png",
+    "size": [
+     794,
+     736
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN16-02",
+    "q": 2,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Texto 2: El comportamiento adecuado Escucha este reportaje. ¿Cuáles de las siguientes declaraciones son correctas? Pon una equis en las cuatro casillas apropiadas. A Hay que pensar en cómo se debe actuar en una entrevista. B Los que han obtenido un nuevo empleo a menudo están nerviosos. C Vivimos en un mundo muy profesional. D Algunos adultos viven como adolescentes. E Los de 17 años actúan como adultos. F No existen reglas sobre cómo comportarse en situaciones sociales. G El mundo laboral tiene sus reglas de conducta. H En un nuevo trabajo no tienes que comportarte de una manera especial."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-6SP02-JUN16-02.png",
+    "size": [
+     794,
+     584
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN16-03",
+    "q": 3,
+    "marks": 4,
+    "stem": "Texto 3: La contaminación del agua Escucha este programa de radio. Luego lee el siguiente resumen del extracto. Rellena los espacios en blanco con la expresión adecuada de la lista de abajo, según lo que oyes.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Los peces tienen dificultades en agua más ............................................................................................. ."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Es problemático cuando ............................................................................................. entran en los ríos."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Hablan de ............................................................................................. que dejan el agua más limpia."
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Es esencial que ............................................................................................. sean más ecológicos. cálida los animales los desechos los granjeros los hogares las plantas los vehículos profunda"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-6SP02-JUN16-03.png",
+    "size": [
+     794,
+     429
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN16-04",
+    "q": 4,
+    "marks": 8,
+    "stem": "Texto 4: Manuel Albarrán Escucha esta entrevista con Manuel Albarrán, diseñador de moda. Contesta las siguientes preguntas en español :",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "¿Por qué trabaja con el metal?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Aparte de los sueños, ¿qué inspira los diseños de Manuel Albarrán?"
+     },
+     {
+      "part": "c",
+      "marks": 2,
+      "text": "¿Por qué considera que el traje que diseñó para la película Maleficent fue “espectacular”? Da 2 ideas. (ii) ..........................................................................................................................................................................................................................................................................."
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "¿Qué contraste hay en el estilo de su joyería?"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "¿Cuándo se sintió ansioso?"
+     },
+     {
+      "part": "f",
+      "marks": 1,
+      "text": "¿Cuál es el aspecto negativo de trabajar con alguna gente famosa?"
+     },
+     {
+      "part": "g",
+      "marks": 1,
+      "text": "¿Por qué era importante comprender el personaje de Angelina Jolie? TOTAL FOR SECTION A = 20 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "L-6SP02-JUN16-04.png",
+    "size": [
+     794,
+     687
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN16-05",
+    "q": 5,
+    "marks": 5,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 5,
+      "text": "SECTION B: READING Texto 5 El cambio climático en México El sur Es probable que el clima de México sea hasta 4 °C más cálido para el período 2020-2080. Se estima que este aumento de la temperatura afectaría drásticamente a la agricultura con reducciones en la aptitud para el cultivo de maíz en casi el 50 % de las tierras cultivables del sur. La zona centro Las reducciones en el índice de precipitación en el centro del país son muy probables. En verano las lluvias podrían disminuir hasta un 5 %. Además, se proyectan retrasos en el inicio de las lluvias, con una extensión de la temporada de lluvias hasta los meses de otoño. La costa La temperatura de la superficie del mar en el Caribe y el Golfo de México podría aumentar, favoreciendo la probabilidad de ciclones tropicales. Aumentaría el nivel del mar con daños considerables en las zonas habitadas de la costa. Hay posibilidad de un mayor número de incendios forestales. El norte Se han empezado algunas estrategias de adaptación, como un programa de plantación de árboles de baja talla que presentan mayor resistencia a sequías. Además se debe mejorar la distribución del agua, reducir su desperdicio y disminuir la contaminación por el abuso de agroquímicos. Según lo que has leído, decide a qué región se refieren las siguientes afirmaciones. Pon una equis en la casilla apropiada. Una región puede tener más de una equis. A B C D El sur La zona La costa El norte centro Habrá más tormentas. (ii) Cambiarán las estaciones del año. (iii) Se cultivan plantas que necesitan menos agua. (iv) Las inundaciones son posibles. Se perjudicará la producción agrícola."
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "L-6SP02-JUN16-05.png",
+    "size": [
+     794,
+     1454
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN16-06",
+    "q": 6,
+    "marks": 5,
+    "stem": "Texto 6 La nutrición de los niños El alcalde de Madrid dijo la semana pasada que, “no hay ningún problema de desnutrición” entre los niños madrileños. Qué frase tan insensible y tan equivocada ya que España es el segundo país de Europa con más pobreza infantil. Una cuarta parte de los niños madrileños no puede comer fruta y verdura todos los días y 2,5 millones de críos están en riesgo de exclusión social. Cierto, Madrid tiene una de las tasas más bajas de pobreza, frente a, por ejemplo, Castilla-La Mancha, pero sigue siendo inaceptable. En julio los comedores infantiles cierran, y muchos niños pierden la única comida sustancial del día. Ayuda en Acción tiene en marcha un maravilloso plan de becas para proporcionar almuerzos equilibrados durante el verano. Ya atiende a 7.200 niños y aspira a llegar a más familias. Busca en Internet, Dile al Hambre para dar apoyo financiero y ¡alimentemos bien a nuestros niños! Read the passage above and answer the following questions in English . Your answers must relate exclusively to the passage and convey all the relevant information provided.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Why does the writer disagree with the Mayor of Madrid’s recent statement?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "What is said about a quarter of children in Madrid?"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "How does Madrid compare with other regions of Spain?"
+     },
+     {
+      "part": "d",
+      "marks": 1,
+      "text": "Why is the summer a difficult time of year for some children?"
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "What can the general public do to help?"
+     }
+    ],
+    "shared": false,
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "L-6SP02-JUN16-06.png",
+    "size": [
+     794,
+     794
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN16-07",
+    "q": 7,
+    "marks": 10,
+    "stem": "Texto 7 Consejos clave para hablar con los adolescentes En la relación entre padres e hijos, la clave está en el diálogo. Hablar de un problema es tenerlo ya medio solucionado. Pero, ¡cuánto cuesta hablar con los hijos adolescentes! ¡Cuántas conversaciones acaban en monólogos! ¡Cuántas finalizan en “no se puede hablar con ella”, “parece que hablamos idiomas diferentes”! Sin embargo, hay que intentarlo. En primer lugar, se trata de buscar el momento adecuado: no cuando los padres quieran, sino cuando el joven lo necesite. No es fácil porque quizá quiera “contar algo” en el momento menos oportuno. En ese caso hay que dejarlo todo y prestarle atención porque, aunque en ese preciso instante haya cosas muy urgentes, seguro que no hay nada más importante. El requisito de toda comunicación es la confianza. Si la primera vez que un hijo nos hace una confidencia un poco chocante nos echamos las manos a la cabeza, probablemente sea la última vez que sea sincero con nosotros. La confianza es una virtud recíproca y si no confiamos en nuestros hijos, aunque nos resulte difícil, nos quedaremos sin saber lo que les pasa. Hay que evitar batallas. El que menos grita parece el más débil pero verdaderamente no gana nadie. Mejor razonar y establecer pactos. Los padres deben saber ceder en lo superficial, para “ganar” en lo esencial. Quizá un adolescente podría ofrecer pasar un domingo con la familia a cambio de un corte de pelo o un tatuaje. Si somos unos padres gruñones que sólo sabemos quejarnos por todo, seguramente estaremos levantando un muro que interrumpe toda comunicación. Algunas expresiones, que usamos demasiado a menudo, como “Eres incapaz de hacerlo”, “Aprende de tu hermano”, no propician el diálogo, sino todo lo contrario. Mejor adoptar una actitud optimista y decirles a los hijos que estamos muy orgullosos de ellos, y que sí pueden lograr lo que intentan. Así es posible ser unos padres con los que se puede hablar. Contesta estas preguntas en español . En la medida de lo posible, debes utilizar tus propias palabras .",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Según el artículo, ¿por qué es importante conversar?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "¿Cómo sabemos que a los padres les resulta díficil hablar con sus hijos?"
+     },
+     {
+      "part": "c",
+      "marks": 1,
+      "text": "¿Por qué puede ser difícil encontrar un buen momento para hablar?"
+     },
+     {
+      "part": "d",
+      "marks": 2,
+      "text": "¿Qué puede ocurrir si los padres reaccionan de una manera fuerte cuando sus hijos les cuentan algo? Da 2 ideas. (ii) ..........................................................................................................................................................................................................................................................................."
+     },
+     {
+      "part": "e",
+      "marks": 1,
+      "text": "¿Por qué son algunas conversaciones como una batalla?"
+     },
+     {
+      "part": "f",
+      "marks": 1,
+      "text": "¿Cómo pueden llegar a un acuerdo los padres y los hijos?"
+     },
+     {
+      "part": "g",
+      "marks": 2,
+      "text": "¿Qué cosas hacen los padres que dificultan la comunicación? Da 2 ideas. (ii) ..........................................................................................................................................................................................................................................................................."
+     },
+     {
+      "part": "h",
+      "marks": 1,
+      "text": "¿Por qué algunos padres tienen éxito en las relaciones con sus hijos? TOTAL FOR SECTION B = 20 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 10,
+    "pages": [
+     10,
+     11
+    ],
+    "img": "L-6SP02-JUN16-07.png",
+    "size": [
+     794,
+     1891
+    ]
+   },
+   {
+    "id": "L-6SP02-JUN16-08",
+    "q": 8,
+    "marks": 30,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 30,
+      "text": "SECTION C: WRITING Texto 8 Los Juegos Olímpicos Un estudio reciente analizó cómo se practican los deportes en América Latina. Del informe se desprende que los Juegos Olímpicos de Londres 2012 inspiraron al 75 % de los latinos a practicar algún deporte. El 57 % de los interesados en practicar deportes suele realizarlos al aire libre, mientras que el 29 % prefiere ejercitarlos en un gimnasio, y el 14 % dentro de su hogar. Se espera que las Olimpiadas de Río sigan esta tendencia. Lees un informe sobre el deporte y decides escribir un artículo para la revista del colegio. Debes escribir 200–220 palabras y debes incluir: • tu opinión sobre la importancia del ejercicio • tu experiencia de hacer deporte en el pasado • cómo se puede combinar el ejercicio con la vida moderna • el efecto que tendrán los Juegos Olímpicos de 2016 TOTAL FOR SECTION C = 30 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "img": "L-6SP02-JUN16-08.png",
+    "size": [
+     794,
+     832
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6SP04",
+  "series": "JUN11",
+  "qp": "LEG-6SP04-QP-JUN11.pdf",
+  "ms": "LEG-6SP04-MS-JUN11.pdf",
+  "ins": null,
+  "total": 55,
+  "items": [
+   {
+    "id": "L-6SP04-JUN11-01",
+    "q": 1,
+    "marks": 10,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Translate the following passage into Spanish . When I was young I’d often dream of travelling to faraway countries. Last year my dream became reality since I have just spent nine months working at a school in South America. I could not have imagined the poverty and suffering that I met. I had only been working a few weeks when I realised that these children were the fortunate ones, rescued from the streets. When I have finished my studies I hope to go back and see the friends I knew. TOTAL FOR SECTION A = 10 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4
+    ],
+    "img": "L-6SP04-JUN11-01.png",
+    "size": [
+     1164,
+     2583
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6SP04-JUN11-01-ms.png",
+    "ms_size": [
+     689,
+     98
+    ]
+   },
+   {
+    "id": "L-6SP04-JUN11-02",
+    "q": 2,
+    "marks": 0,
+    "stem": "SECTION B: EITHER CREATIVE OR DISCURSIVE ESSAY Escoge una de las siguientes preguntas y escribe 240–270 palabras en español. Creative Writing",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Escribe una conversación entre los padres y un(a) joven que quiere pasar un año viajando por el mundo."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Era una noche oscura y fría. Llovía, y Luis se apresuraba para volver a casa lo antes posible. La calle estaba desierta, pero al doblar la esquina Luis se dio cuenta de que un coche se había parado justo delante de él y, al acercarse, se abrió la puerta del pasajero y …. Continúa la historia, explicando lo que pasó después."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "DESASTRE NATURAL: SE NECESITA AYUDA INTERNACIONAL Imagina que eres miembro de un equipo internacional que está ayudando a las víctimas de un desastre natural. Describe tus experiencias. Discursive Essay"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "La tecnología de hoy amenaza con destrozar la cultura tradicional. ¿Qué piensas? Razona tus opiniones."
+     },
+     {
+      "part": "e",
+      "marks": 0,
+      "text": "Algunos dicen que la falta de disciplina en los colegios e institutos es la culpa de los estudiantes. ¿Qué piensas? Razona tus opiniones."
+     },
+     {
+      "part": "f",
+      "marks": 0,
+      "text": "La violencia nunca puede justificarse como solución política. ¿Estás de acuerdo? Justifica tus opiniones."
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "Los futbolistas y los grupos de música pop que ganan muchísimo dinero no son buenos modelos para la juventud. ¿Estás de acuerdo o no? Justifica tus opiniones. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number:"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Question 2 (b) Question 2 (c)"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Question 2 (e) Question 2 (f)"
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "TOTAL FOR SECTION B = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "img": "L-6SP04-JUN11-02.png",
+    "size": [
+     1164,
+     7855
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6SP04-JUN11-02-ms.png",
+    "ms_size": [
+     689,
+     33
+    ]
+   },
+   {
+    "id": "L-6SP04-JUN11-03",
+    "q": 3,
+    "marks": 45,
+    "stem": "SECTION C: RESEARCH-BASED ESSAY Escribe sobre uno de los siguientes temas en español. Escribe 240–270 palabras.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Región geográfica ¿Cuál es el mayor problema medioambiental de la región o ciudad que has estudiado? ¿Qué están haciendo para solucionarlo?"
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Estudio histórico Evalúa la época histórica que has estudiado. ¿Qué importancia tiene para el desarrollo del país?"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Rasgos de la sociedad hispano-hablante moderno Evalúa uno de los principales problemas que afecta a la gente en la sociedad contemporánea que has estudiado."
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "La literatura y las artes ¿Cuál es el tema principal de la obra que has estudiado? ¿Qué relevancia tiene para nosotros hoy? Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number:"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Question 3 (b)"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Question 3 (d) TOTAL FOR SECTION C = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 10,
+    "pages": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "img": "L-6SP04-JUN11-03.png",
+    "size": [
+     1164,
+     7621
+    ],
+    "ms_page": 3,
+    "ms_img": "L-6SP04-JUN11-03-ms.png",
+    "ms_size": [
+     689,
+     704
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6SP04",
+  "series": "JUN12",
+  "qp": "LEG-6SP04-QP-JUN12.pdf",
+  "ms": "LEG-6SP04-MS-JUN12.pdf",
+  "ins": null,
+  "total": 55,
+  "items": [
+   {
+    "id": "L-6SP04-JUN12-01",
+    "q": 1,
+    "marks": 10,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Translate the following passage into Spanish. My parents always encouraged me from childhood to be concerned about the environment by saving energy and recycling the rubbish. When I was older I wanted my school friends to follow my example but their lack of support disappointed me. When I see reports in the newspapers about floods, droughts and other natural disasters and realise that they are caused by climate change, sometimes I wonder whether we in the developed world could have helped to prevent such catastrophes. 2 TOTAL FOR SECTION A = 10 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4
+    ],
+    "img": "L-6SP04-JUN12-01.png",
+    "size": [
+     879,
+     521
+    ]
+   },
+   {
+    "id": "L-6SP04-JUN12-02",
+    "q": 2,
+    "marks": 0,
+    "stem": "SECTION B: CREATIVE OR DISCURSIVE ESSAY Escoge una de las siguientes preguntas y escribe 240-270 palabras en español . Creative Writing",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Escribe una conversación entre tú, que quieres buscar un trabajo a tiempo parcial, y tus padres que temen que pueda perjudicar tus estudios."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Raúl se levantó temprano, se vistió y desayunó de prisa. Para él, esta entrevista era el día más importante de su vida… Continúa la historia, explicando lo que pasó después."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "CURSO DE ACTIVIDADES PARA NIÑOS Y NIÑAS MENOS PRIVILEGIADOS NECESITAMOS JóVENES PARA AYUDAR Imagina que ayudaste con este curso durante tus vacaciones de verano. Describe tu experiencia y explica por qué fue gratificante. 4 Discursive Essay"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Desempleo…conducta antisocial. ¿La solución? …servicio comunitario obligatorio. ¿Estás de acuerdo? Justifica tus opiniones."
+     },
+     {
+      "part": "e",
+      "marks": 0,
+      "text": "A los héroes e ídolos de los jóvenes, les encanta la publicidad. Por eso, no tienen el derecho a quejarse de los medios de comunicación cuando éstos publican artículos negativos sobre sus vidas personales. ¿Estás de acuerdo? Razona tus ideas."
+     },
+     {
+      "part": "f",
+      "marks": 0,
+      "text": "Los alimentos modificados genéticamente son potencialmente peligrosos. No se debería jugar con la naturaleza. ¿Estás de acuerdo? Justifica tus opiniones."
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "Estudiar historia es inútil; no nos enseña nada. ¿Estás de acuerdo? Justifica tus opiniones. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number:"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Question 2 (b) Question 2 (c)"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Question 2 (e) Question 2 (f)"
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "6 8 TOTAL FOR SECTION B = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "img": "L-6SP04-JUN12-02.png",
+    "size": [
+     879,
+     2071
+    ]
+   },
+   {
+    "id": "L-6SP04-JUN12-03",
+    "q": 3,
+    "marks": 45,
+    "stem": "SECTION C : RESEARCH-BASED ESSAY Escribe sobre uno de los siguientes temas en español. Escribe 240-270 palabras.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Región geográfica Describe los principales recursos económicos de la región o ciudad que hayas estudiado. Evalúa su importancia para esa región o ciudad."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Estudio histórico Examina la importancia de un personaje histórico que hayas estudiado. ¿Por qué es famoso(-a)?"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Rasgos de la sociedad hispano hablante moderna ¿Cuáles han sido los acontecimientos políticos recientes más importantes de la sociedad hispanohablante que hayas estudiado? ¿Por qué tienen importancia en el desarrollo de la sociedad?"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "La literatura y las artes Describe el carácter de uno/una de los/las protagonistas en el texto o la película que hayas estudiado. Evalúa su importancia en el desarrollo de la obra. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number:"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Question 3 (b)"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Question 3 (d) 10 12 14 TOTAL FOR SECTION C = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 10,
+    "pages": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "img": "L-6SP04-JUN12-03.png",
+    "size": [
+     879,
+     1315
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6SP04",
+  "series": "JUN13",
+  "qp": "LEG-6SP04-QP-JUN13.pdf",
+  "ms": "LEG-6SP04-MS-JUN13.pdf",
+  "ins": null,
+  "total": 55,
+  "items": [
+   {
+    "id": "L-6SP04-JUN13-01",
+    "q": 1,
+    "marks": 10,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Translate the following passage into Spanish. When he leaves school, Emilio intends to become a doctor. Three weeks ago he did his work experience in a hospital where he learnt about the challenges of the job, but he had already been thinking of medicine as a career for two years. His parents share his enthusiasm and want him to follow his uncle’s example and have his own clinic. This summer he will take his exams and hopes that the results will be good enough to get into university. 2 TOTAL FOR SECTION A = 10 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4
+    ],
+    "img": "L-6SP04-JUN13-01.png",
+    "size": [
+     879,
+     509
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6SP04-JUN13-01-ms.png",
+    "ms_size": [
+     690,
+     49
+    ]
+   },
+   {
+    "id": "L-6SP04-JUN13-02",
+    "q": 2,
+    "marks": 0,
+    "stem": "SECTION B: CREATIVE OR DISCURSIVE ESSAY Escoge uno de los siguientes temas y escribe 240–270 palabras en español . Creative Writing",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Sueñas con ser deportista profesional. Escribe una conversación entre tú y tu padre / tu madre que teme que este sueño pudiera perjudicar tus estudios."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Por fin la carta de la empresa había llegado. Álvaro se apresuró a leerla y exclamó con emoción: ‘¡Qué oportunidad! ¡Por fin tengo mi futuro asegurado!’ Continúa la historia, explicando lo que pasó después."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "AUDICIONES BUSCAMOS MÚSICOS JÓVENES PARA UNA NUEVA ORQUESTA JUVENIL Imagina que eres un / una músico joven y describe tu experiencia cuando te presentaste para la audición y lo que pasó después. 4 Discursive Essay"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "En este clima económico el gobierno no debería gastar tanto dinero en las artes. ¿Qué opinas? Razona tus opiniones."
+     },
+     {
+      "part": "e",
+      "marks": 0,
+      "text": "Una sociedad civilizada no puede aceptar el concepto de la eutanasia. ¿Estás de acuerdo? Justifica tus opiniones."
+     },
+     {
+      "part": "f",
+      "marks": 0,
+      "text": "La monarquía ya no tiene relevancia en el mundo moderno. ¿Estás de acuerdo? Razona tus opiniones."
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "La informática debería ser una asignatura obligatoria en los institutos. ¿Estás de acuerdo? Justifica tus opiniones. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number:"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Question 2 (b) Question 2 (c)"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Question 2 (e) Question 2 (f)"
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "6 8 TOTAL FOR SECTION B = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "img": "L-6SP04-JUN13-02.png",
+    "size": [
+     879,
+     2008
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6SP04-JUN13-02-ms.png",
+    "ms_size": [
+     690,
+     33
+    ]
+   },
+   {
+    "id": "L-6SP04-JUN13-03",
+    "q": 3,
+    "marks": 45,
+    "stem": "SECTION C: RESEARCH-BASED ESSAY Este ensayo tiene que relacionarse con la cultura y/o la sociedad de un país, países o comunidad hispanohablante. Escribe sobre uno de los siguientes temas en español. Escribe 240–270 palabras.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Región geográfica Describe un evento clave y analiza su importancia para la región o la ciudad que has estudiado."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Estudio histórico Evalúa la importancia de un episodio nacional en el desarrollo del país que has estudiado."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Rasgos de la sociedad hispanohablante moderna Describe una evolución social o política en la sociedad hispanohablante que has estudiado. Explica las reacciones de la sociedad frente a esta evolución."
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "La literatura y las artes Examina la importancia del entorno social y cultural en el texto o la película que has estudiado. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number:"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Question 3 (b)"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Question 3 (d) 10 12 14 TOTAL FOR SECTION C = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 10,
+    "pages": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "img": "L-6SP04-JUN13-03.png",
+    "size": [
+     879,
+     1304
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6SP04-JUN13-03-ms.png",
+    "ms_size": [
+     690,
+     849
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6SP04",
+  "series": "JUN14",
+  "qp": "LEG-6SP04-QP-JUN14.pdf",
+  "ms": "LEG-6SP04-MS-JUN14.pdf",
+  "ins": null,
+  "total": 55,
+  "items": [
+   {
+    "id": "L-6SP04-JUN14-01",
+    "q": 1,
+    "marks": 10,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Translate the following passage into Spanish . My sister and I first visited Asturias two years ago when our parents decided to spend a holiday in the north rather than the south of Spain. My sister would have preferred to return to the warm Mediterranean climate but nevertheless she agreed to go with them. If we had known that the coast had as many beautiful beaches and was less crowded, we might have been more enthusiastic. I enjoyed the prehistoric caves and the wildlife and best of all was the quiet atmosphere compared with Andalusia. TOTAL FOR SECTION A = 10 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-6SP04-JUN14-01.png",
+    "size": [
+     794,
+     318
+    ],
+    "ms_page": 2,
+    "ms_img": "L-6SP04-JUN14-01-ms.png",
+    "ms_size": [
+     690,
+     19
+    ]
+   },
+   {
+    "id": "L-6SP04-JUN14-02",
+    "q": 2,
+    "marks": 0,
+    "stem": "SECTION B: CREATIVE OR DISCURSIVE ESSAY Escoge una de las siguientes preguntas y escribe 240 – 270 palabras en español . Creative Writing",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Escribe una conversación entre tus padres, que están pensando en mudarse de casa a un pueblecito lejano, y tú, que temes perder a tus amigos y tu vida social."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Era el día del gran partido y Javier salió de casa temprano para ir al estadio pero nada podría haberle preparado para lo que sucedió después. Continúa la historia explicando lo que pasó después."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "SERVICIO DE VOLUNTARIOS EN EL EXTRANJERO Necesitamos jóvenes para ayudar con el trabajo que estamos haciendo en países en vías de desarrollo. Imagina que pasaste dos meses haciendo servicio voluntario en un país en vías de desarrollo. Describe tu experiencia. Discursive Essay"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "La energía alternativa cuesta mucho y además no es eficaz. ¿Estás de acuerdo? Justifica tus opiniones."
+     },
+     {
+      "part": "e",
+      "marks": 0,
+      "text": "Las artes creativas, ¿deberían ser obligatorias en los colegios o son un lujo que se puede considerar como un pasatiempo? Razona tus opiniones."
+     },
+     {
+      "part": "f",
+      "marks": 0,
+      "text": "La cultura de las bandas juveniles ha reemplazado la importancia de la familia en la vida de algunos jóvenes. ¿Estás de acuerdo? Justifica tus opiniones."
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "¿Deberíamos aceptar la inmigración de los que no hablan la lengua del país y desconocen su cultura? Razona tus opiniones. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number:"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Question 2 (b) Question 2 (c)"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Question 2 (e) Question 2 (f)"
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "TOTAL FOR SECTION B = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "img": "L-6SP04-JUN14-02.png",
+    "size": [
+     794,
+     1476
+    ],
+    "ms_page": 2,
+    "ms_img": "L-6SP04-JUN14-02-ms.png",
+    "ms_size": [
+     690,
+     33
+    ]
+   },
+   {
+    "id": "L-6SP04-JUN14-03",
+    "q": 3,
+    "marks": 45,
+    "stem": "SECTION C: RESEARCH-BASED ESSAY Este ensayo tiene que relacionarse con la cultura y/o la sociedad de un país, países o comunidad hispanohablante. Escribe sobre uno de los siguientes temas en español. Escribe 240 – 270 palabras .",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Región geográfica Describe una de las principales tradiciones de la región o ciudad que has estudiado. Evalúa las razones de la importancia de esta tradición."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Estudio histórico En tu opinión, ¿cuál es la época más interesante en el desarrollo del país que has estudiado? Explica su importancia."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Rasgos de la sociedad hispanohablante moderna ¿Cuáles han sido los problemas sociales o políticos que han afectado a la sociedad hispanohablante que has estudiado? Evalúa lo que están haciendo las autoridades para solucionarlos."
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "La literatura y las artes Las técnicas estilísticas, ¿cómo nos ayudan a entender más profundamente el tema principal del texto o de la película que has estudiado? Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number:"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Question 3 (b)"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Question 3 (d) TOTAL FOR SECTION C = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 10,
+    "pages": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "img": "L-6SP04-JUN14-03.png",
+    "size": [
+     794,
+     910
+    ],
+    "ms_page": 2,
+    "ms_img": "L-6SP04-JUN14-03-ms.png",
+    "ms_size": [
+     690,
+     824
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6SP04",
+  "series": "JUN15",
+  "qp": "LEG-6SP04-QP-JUN15.pdf",
+  "ms": "LEG-6SP04-MS-JUN15.pdf",
+  "ins": null,
+  "total": 55,
+  "items": [
+   {
+    "id": "L-6SP04-JUN15-01",
+    "q": 1,
+    "marks": 10,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Translate the following passage into Spanish . Of all the problems that worry teenagers nowadays, it could be said that unemployment is the worst since it often leads to poverty and anti-social behaviour. However, a friend of mine, who had been out of work for more than two years, took part in a training programme for young people and, after having learnt new skills, now has a full-time job with good prospects for the future. He hopes that other young people do what he did and improve their chances in life. TOTAL FOR SECTION A = 10 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-6SP04-JUN15-01.png",
+    "size": [
+     794,
+     352
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6SP04-JUN15-01-ms.png",
+    "ms_size": [
+     1010,
+     201
+    ]
+   },
+   {
+    "id": "L-6SP04-JUN15-02",
+    "q": 2,
+    "marks": 0,
+    "stem": "SECTION B: CREATIVE OR DISCURSIVE ESSAY Escoge una de las siguientes preguntas y escribe 240–270 palabras en español . Creative Writing",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Escribe una conversación entre tú, que quieres hacerte un tatuaje, y tus padres, a quienes no les gusta nada la idea."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Inés salió del aeropuerto llena de ilusión. Era la primera vez que había viajado sola al extranjero y esperaba pasarlo bien, pero nunca hubiera podido imaginar lo que iba a suceder. Continúa la historia explicando lo que pasó después."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "FESTIVAL INTERNACIONAL CAUSA POLÉMICA Imagina que eres periodista y estuviste en este festival. Escribe un reportaje sobre los eventos que causaron tanta controversia. Discursive Essay"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "No vale la pena ir a la universidad porque no te prepara para el mundo del trabajo y acabas con muchas deudas. ¿Estás de acuerdo? Justifica tus opiniones."
+     },
+     {
+      "part": "e",
+      "marks": 0,
+      "text": "Es posible llevar una vida sana sin gastar mucho dinero. ¿Estás de acuerdo? Razona tus ideas."
+     },
+     {
+      "part": "f",
+      "marks": 0,
+      "text": "Los padres deberían controlar cómo usan Internet sus hijos. ¿Estás de acuerdo? Justifica tus opiniones."
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "La construcción de líneas para los trenes de alta velocidad no puede ser justificada porque tiene un efecto adverso sobre el medio ambiente. ¿Estás de acuerdo? Razona tus opiniones. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number:"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Question 2 (b) Question 2 (c)"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Question 2 (e) Question 2 (f)"
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "TOTAL FOR SECTION B = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "img": "L-6SP04-JUN15-02.png",
+    "size": [
+     794,
+     1454
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6SP04-JUN15-02-ms.png",
+    "ms_size": [
+     1010,
+     164
+    ]
+   },
+   {
+    "id": "L-6SP04-JUN15-03",
+    "q": 3,
+    "marks": 45,
+    "stem": "SECTION C: RESEARCH BASED ESSAY Este ensayo tiene que relacionarse con la cultura y/o la sociedad de un país, países o comunidad hispanohablante. Escribe sobre uno de los siguientes temas en español. Escribe 240–270 palabras.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Región geográfica Describe una persona o personas de importancia de la región o ciudad que has estudiado. Explica el impacto que ha(n) tenido en la región/ciudad."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Estudio histórico ¿Cuál era una de las principales preocupaciones durante la época histórica que has estudiado? ¿Cómo afectó el desarrollo del país?"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Rasgos de la sociedad hispanohablante moderna Describe uno de los cambios culturales o sociales más importantes en la sociedad hispanohablante que has estudiado y explica las consecuencias que tiene para esa sociedad contemporánea."
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "La literatura y las artes Describe uno de los protagonistas del libro o de la película que has estudiado y explica su papel en el desarrollo de uno de los temas de la obra. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number:"
+     },
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Question 3 (b)"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Question 3 (d) TOTAL FOR SECTION C = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 10,
+    "pages": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "img": "L-6SP04-JUN15-03.png",
+    "size": [
+     794,
+     930
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6SP04-JUN15-03-ms.png",
+    "ms_size": [
+     1010,
+     562
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "6SP04",
+  "series": "JUN16",
+  "qp": "LEG-6SP04-QP-JUN16.pdf",
+  "ms": "LEG-6SP04-MS-JUN16.pdf",
+  "ins": null,
+  "total": 55,
+  "items": [
+   {
+    "id": "L-6SP04-JUN16-01",
+    "q": 1,
+    "marks": 10,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Translate the following passage into Spanish . Last August was quite special. I had already been preparing for the sailing championship for three months, when I realised that my mother wanted to compete as a member of her company’s team. Although we had always avoided going on a diet, this time it was necessary to do it. My mother said she loved spending time with me as we almost never see each other. If we continued training together, we could take part in more competitions. TOTAL FOR SECTION A = 10 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-6SP04-JUN16-01.png",
+    "size": [
+     794,
+     324
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6SP04-JUN16-01-ms.png",
+    "ms_size": [
+     1010,
+     194
+    ]
+   },
+   {
+    "id": "L-6SP04-JUN16-02",
+    "q": 2,
+    "marks": 0,
+    "stem": "SECTION B: CREATIVE OR DISCURSIVE ESSAY Escoge una de las siguientes preguntas y escribe 240–270 palabras en español . Creative Writing",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Escribe una conversación entre tus padres, que prefieren que vayas a la universidad local, y tú, que quieres ir a una universidad lejos de casa."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Cuando Rodrigo llegó a casa no quiso hablar y se encerró en su cuarto. Su hermana Luisa, llena de curiosidad, decidió abrir la maleta de Rodrigo. Se sorprendió mucho al encontrar… Continúa la historia explicando lo que encontró Luisa y lo que pasó después."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "CONCURSO DE ECOLOGÍA 2016 LOS GANADORES VIAJAN A HACER ECOTURISMO EN CENTROAMÉRICA Imagina que eres uno/a de los/las ganadores/as. Escribe un reportaje para una revista de ecología sobre tu experiencia en Centroamérica. Discursive Essay"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Los países desarrollados deberían hacer más para apoyar a los países en vías de desarrollo. ¿Estás de acuerdo? Justifica tus opiniones."
+     },
+     {
+      "part": "e",
+      "marks": 0,
+      "text": "Si un hombre o una mujer practica un deporte a nivel profesional, los dos deberían tener el mismo salario. ¿Estás de acuerdo? Razona tus ideas."
+     },
+     {
+      "part": "f",
+      "marks": 0,
+      "text": "Los animales no deberían utilizarse para el entretenimiento de los seres humanos. ¿Estás de acuerdo? Justifica tus opiniones."
+     },
+     {
+      "part": "g",
+      "marks": 0,
+      "text": "Todos tienen derecho a llevar símbolos religiosos en su vida diaria. ¿Estás de acuerdo? Razona tus opiniones. Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 2 (a) Question 2 (b) Question 2 (c) Question 2 (d) Question 2 (e) Question 2 (f) Question 2 (g) TOTAL FOR SECTION B = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "img": "L-6SP04-JUN16-02.png",
+    "size": [
+     794,
+     1446
+    ],
+    "ms_page": 4,
+    "ms_img": "L-6SP04-JUN16-02-ms.png",
+    "ms_size": [
+     1010,
+     115
+    ]
+   },
+   {
+    "id": "L-6SP04-JUN16-03",
+    "q": 3,
+    "marks": 45,
+    "stem": "SECTION C: RESEARCH BASED ESSAY Este ensayo tiene que relacionarse con la cultura y/o la sociedad de un país, países o comunidad hispanohablante. Escribe sobre uno de los siguientes temas en español. Escribe 240–270 palabras.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Región geográfica Elige un tema social o político que haya afectado a la región o ciudad que has estudiado. Analiza los efectos positivos y negativos que ha tenido en la región o ciudad."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Estudio histórico Identifica un personaje clave de la época histórica que has estudiado. Evalúa el impacto que tuvo en la vida social o política del país."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Rasgos de la sociedad hispanohablante moderna Escoge un acontecimiento social o cultural reciente en la sociedad hispanohablante que has estudiado y evalúa su importancia para esa sociedad."
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "La literatura y las artes ¿Cómo entendemos la sociedad de la época a través de los personajes del texto o de la película que has estudiado? Indicate which question you are answering by marking a cross in the box . If you change your mind, put a line through the box and then indicate your new question with a cross . Chosen question number: Question 3 (a) Question 3 (b) Question 3 (c) Question 3 (d) TOTAL FOR SECTION C = 45 MARKS"
+     }
+    ],
+    "shared": false,
+    "page": 10,
+    "pages": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "img": "L-6SP04-JUN16-03.png",
+    "size": [
+     794,
+     848
+    ],
+    "ms_page": 5,
+    "ms_img": "L-6SP04-JUN16-03-ms.png",
+    "ms_size": [
+     1010,
+     498
+    ]
+   }
+  ]
+ }
+]
