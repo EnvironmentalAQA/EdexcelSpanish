@@ -102,12 +102,12 @@ def parse_qp(path, paper):
             l["x1"] -= dx
         bottom = content_bottom(page, ls)
         for k, l in enumerate(ls):
+            if re.search(r"TOTAL FOR PAPER", l["t"]) and l["y"] > 50:   # may sit below the content bottom
+                end = (pn, l["y"])
+                break
             if l["y"] < 50 or l["y"] > bottom + 2:
                 continue
             t = l["t"]
-            if re.search(r"TOTAL FOR PAPER", t):
-                end = (pn, l["y"])
-                break
             mt = re.search(r"Total for Question (\d{1,2}) = (\d{1,3}) marks", t, re.I)
             if mt:
                 qtotals[int(mt.group(1))] = int(mt.group(2))
