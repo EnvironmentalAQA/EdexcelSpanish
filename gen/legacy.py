@@ -159,6 +159,9 @@ def papers_of(slug):
 def judge(it):
     """(topics, part_topics, share, offspec_hit).  A part counts as on the specification when its keywords (plus the
     stem's) score PART_MIN for a current topic, or its wording is close (SIM_MIN) to what the site holds for a topic."""
+    force = getattr(LS, "KEEP_TOPIC", {}).get(it.get("id"))    # read by hand: on a current topic the keywords miss
+    if force:
+        return [force], [force] * len(it["subs"]), 1.0, None
     S0 = sim()
     pre = getattr(LS, "SHARED_TOPICS", None) if it.get("shared") else None   # e.g. "rm-": research questions on a shared scenario
     if not pre and getattr(LS, "UNIT_TOPICS", {}).get(it.get("unit")):         # an old unit maps onto known topic families

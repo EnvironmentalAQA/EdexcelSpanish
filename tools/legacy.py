@@ -461,7 +461,7 @@ def print_regions(doc, regs, labels):
 MSLAB = re.compile(r"^(?:Question\s*|Q\s*|No\.?\s*)?(\d{1,2})\s*(?:\.|\(\s*[a-z]|[a-z](?:[ivx]+)?\b|\s+(?-i:[A-Z][a-z])|$)", re.I)
 
 
-def parse_ms(path, qnums):
+def parse_ms(path, qnums, strong=False):
     """[(qn, page, y, label_box)] - where each question's rows start, chosen as the run of labels that best
     follows the question order (so guidance pages and numbers inside answers are skipped)."""
     doc = pymupdf.open(path)
@@ -469,6 +469,15 @@ def parse_ms(path, qnums):
     for pn in range(len(doc)):
         page = doc[pn]
         ls_ = body(page, lines_of(page))
+        # "Question" / "Number" / "1" stacked in a table cell: the lone digit can sit right of the 15% line body() uses
+        H = page.rect.height
+        allb = [l for l in lines_of(page) if H * 0.058 < l["y"] < H * 0.945]
+        for j, l in enumerate(allb):
+            if re.fullmatch(r"Question", l["t"], re.I) and l["x"] < l["W"] * 0.3:
+                for d in allb[j + 1:j + 4]:
+                    if re.fullmatch(r"\d{1,2}", d["t"]) and abs(d["x"] - l["x"]) < 6 and 0 < d["y"] - l["y"] < 40:
+                        cands.append((int(d["t"]), pn, l["y"], d))
+                        break
         for j, l in enumerate(ls_):
             if re.fullmatch(r"Question", l["t"], re.I) and j + 1 < len(ls_) and re.fullmatch(r"\d{1,2}", ls_[j + 1]["t"]) \
                     and ls_[j + 1]["y"] - l["y"] < 40:      # "Question" and its number on separate lines (a table cell)
@@ -478,6 +487,12 @@ def parse_ms(path, qnums):
                 m = MSLAB.match(l["first"]) or MSLAB.match(l["t"])
                 if m and not re.search(r"\b(19|20)\d\d\b|marks? scheme|\bmark\b.*\bfor\b", l["t"], re.I):
                     cands.append((int(m.group(1)), pn, l["y"], l))
+    if strong:
+        # numbered answer chunks ("1.", "2." rows of a translation grid) come before the real "Q02(a)" / "Question 2"
+        # labels: where a question has such a label, only that kind counts
+        isq = lambda c: re.match(r"^(Q\s*0?\d|Question\s*\d|\d{1,2}\s*\(\s*[a-z]\s*\))", c[3]["t"], re.I) is not None
+        sq = {c[0] for c in cands if isq(c)}
+        cands = [c for c in cands if isq(c) or c[0] not in sq]
     best = []
     for i, c in enumerate(cands):
         if c[0] != qnums[0]:
@@ -489,6 +504,28 @@ def parse_ms(path, qnums):
                 k += 1
         if len(seq) > len(best):
             best = seq
+    if not best and len(qnums) > 1:
+        # first question's rows carry no number (6SP04 June 2012): start it at the first "Question" column header
+        # that comes before the second question's label
+        for i, c in enumerate(cands):
+            if c[0] != qnums[1]:
+                continue
+            hdr = None
+            for pn in range(c[1] + 1):
+                for l in lines_of(doc[pn]):
+                    if re.fullmatch(r"Question(\s+number)?", l["t"], re.I) and l["x"] < l["W"] * 0.3 and (pn, l["y"]) < (c[1], c[2]):
+                        hdr = (qnums[0], pn, l["y"], l)
+                        break
+                if hdr:
+                    break
+            if hdr:
+                seq, k = [hdr, c], 2
+                for d in cands[i + 1:]:
+                    if k < len(qnums) and d[0] == qnums[k] and (d[1], d[2]) > (seq[-1][1], seq[-1][2]):
+                        seq.append(d)
+                        k += 1
+                best = seq
+                break
     out = []
     for qn, pn, y, l in best:
         out.append((qn, pn, y, number_box(doc[pn], l, qn)))
@@ -557,7 +594,7 @@ def main():
         msdoc, msl = (None, [])
         if fs.get("MS"):
             try:
-                msdoc, msl = parse_ms(os.path.join(SRC, fs["MS"]), qnums)
+                msdoc, msl = parse_ms(os.path.join(SRC, fs["MS"]), qnums, unit in getattr(_LS, "MS_STRONG_UNITS", ()))
             except Exception as e:
                 print(f"   MS error {unit} {series}: {e}")
         total = sum(q["marks"] for q in qs)

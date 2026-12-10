@@ -57,3 +57,8 @@ UNIT_TOPICS = {"6SP02": _THEMES, "6SP04": ["trans-es"]}
 KW_ONLY = {"6SP02", "6SP04"}
 REPLACE_KW = {"trans-es": [(r"translate the following passage into spanish|traduce", 20)]}
 PART_MIN = 12       # a reading text belongs to a theme only when several of its words point there
+# Read by hand: reading texts squarely on a 9SP0 theme whose parts score just under PART_MIN
+KEEP_TOPIC = {
+    "L-6SP02-JUN13-06": "trabajo",      # El empleo y las redes sociales: job hunting and social networks
+}
+MS_STRONG_UNITS = ("6SP04",)   # its mark schemes number the translation chunks 1., 2., ... before "Q02(a)"
