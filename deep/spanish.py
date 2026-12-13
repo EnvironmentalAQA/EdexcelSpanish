@@ -39,7 +39,7 @@ TR_CAPS = [
 
 DEEP = [
     dict(topic="transicion", title="De la guerra a la democracia: la cronología",
-         intro="Essays on Theme 4 reward <b>precise dates and named facts</b>. Step through the three periods, then use the connectors to evaluate.",
+         intro="Theme 4 is tested in Paper 1 (listening and reading) and in the speaking discussion, not in the Paper 2 essays, which are on your works. Answers there reward <b>precise dates and named facts</b>. Step through the three periods, then use the connectors to evaluate.",
          blocks=[
              ("anim", "España 1931–1982", TL, TL_CAPS),
              ("table", ["Para evaluar", "Ejemplo"], [
